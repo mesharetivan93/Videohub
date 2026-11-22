@@ -1,0 +1,49 @@
+{
+ "port": 7788,
+ "agentName": "Claude",
+ "outputsDir": "E:\\VideoHub\\outputs",
+ "soundLibDir": "E:\\VideoHub\\sounds",
+ "archiveDir": "E:\\VideoHub\\archive",
+ "studioDir": null,
+ "skipFolders": [
+  "tools",
+  "fonts",
+  "test",
+  "render",
+  "videos",
+  "thumbnails",
+  "assets",
+  "BT Channel Videos",
+  "Social Posts"
+ ],
+ "maxParallelRenders": 1,
+ "secondRenderMinFreeMB": 8000,
+ "snapsMaxAgeDays": 14,
+ "tempMaxAgeDays": 14,
+ "bloatWarnRatio": 3,
+ "render": {
+  "encoder": "auto"
+ },
+ "agentActivity": true,
+ "autoCleanPrompt": true,
+ "autoCleanMinMB": 500,
+ "chunkDays": 7,
+ "roots": [
+  {
+   "path": "E:\\VideoHub\\films",
+   "type": "container",
+   "enabled": true
+  },
+  {
+   "path": "E:\\AI Faceless Video Automation",
+   "type": "container",
+   "enabled": true
+  },
+  {
+   "path": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "type": "media",
+   "enabled": true
+  }
+ ],
+ "baseDir": "E:\\VideoHub"
+}

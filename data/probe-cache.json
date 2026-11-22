@@ -1,0 +1,218 @@
+{
+ "e:\\ai faceless video automation\\byrne-v3\\out\\final.mp4": {
+  "sig": "16894309:1794991955730",
+  "info": {
+   "ok": true,
+   "dur": 59.53,
+   "bitrate": 2270231,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\byrne-v3\\out\\silent.mp4": {
+  "sig": "17852606:1794991949162",
+  "info": {
+   "ok": true,
+   "dur": 59.54,
+   "bitrate": 2398684,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\sc-v1\\out\\silent.mp4": {
+  "sig": "15177342:1795378476784",
+  "info": {
+   "ok": true,
+   "dur": 53.42,
+   "bitrate": 2272964,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\gd-v1\\out\\silent.mp4": {
+  "sig": "12113923:1795353608329",
+  "info": {
+   "ok": true,
+   "dur": 49.83,
+   "bitrate": 1944658,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\witty-alien-v3\\out\\v3_final_720.mp4": {
+  "sig": "3292032:1794986708725",
+  "info": {
+   "ok": true,
+   "dur": 53.87,
+   "bitrate": 488915,
+   "w": 720,
+   "h": 1280,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\witty-alien-v3\\out\\v3_1080_raw.mp4": {
+  "sig": "5196889:1794986791387",
+  "info": {
+   "ok": true,
+   "dur": 53.89,
+   "bitrate": 771509,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\witty-alien-v3\\out\\v3_raw.mp4": {
+  "sig": "4165193:1794985261223",
+  "info": {
+   "ok": true,
+   "dur": 53.89,
+   "bitrate": 618348,
+   "w": 720,
+   "h": 1280,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\bt channel videos\\byrne_vs_fischer_v3.mp4": {
+  "sig": "16894309:1794991955897",
+  "info": {
+   "ok": true,
+   "dur": 59.53,
+   "bitrate": 2270231,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\bt channel videos\\carlsen_vs_gukesh_2025.mp4": {
+  "sig": "13567903:1795233141774",
+  "info": {
+   "ok": true,
+   "dur": 54.38,
+   "bitrate": 1996062,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\bt channel videos\\garry kasparov vs deep blue.mp4": {
+  "sig": "5989043:1794252348088",
+  "info": {
+   "ok": true,
+   "dur": 60.1,
+   "bitrate": 797210,
+   "w": 720,
+   "h": 1280,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\bt channel videos\\gukesh_vs_ding_world_championship_2024.mp4": {
+  "sig": "11718385:1795353650213",
+  "info": {
+   "ok": true,
+   "dur": 49.83,
+   "bitrate": 1881161,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\bt channel videos\\immortal_game_anderssen_vs_kieseritzky.mp4": {
+  "sig": "19174178:1794993021213",
+  "info": {
+   "ok": true,
+   "dur": 58.56,
+   "bitrate": 2619378,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\bt channel videos\\kasparov_topalov_1999.mp4": {
+  "sig": "13891885:1795138186066",
+  "info": {
+   "ok": true,
+   "dur": 57.35,
+   "bitrate": 1937737,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\bt channel videos\\morphy_opera_game_1858.mp4": {
+  "sig": "14680290:1795137335999",
+  "info": {
+   "ok": true,
+   "dur": 57.45,
+   "bitrate": 2044395,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\bt channel videos\\sindarov_vs_caruana_candidates_2026.mp4": {
+  "sig": "14729583:1795378490961",
+  "info": {
+   "ok": true,
+   "dur": 53.42,
+   "bitrate": 2205907,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\bt channel videos\\witty_alien_vs_carlsen_v3.mp4": {
+  "sig": "3292032:1794985268408",
+  "info": {
+   "ok": true,
+   "dur": 53.87,
+   "bitrate": 488915,
+   "w": 720,
+   "h": 1280,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\gd-v1\\out\\final.mp4": {
+  "sig": "11718385:1795381422611",
+  "info": {
+   "ok": true,
+   "dur": 49.83,
+   "bitrate": 1881161,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\sc-v1\\out\\final.mp4": {
+  "sig": "14729583:1795381420986",
+  "info": {
+   "ok": true,
+   "dur": 53.42,
+   "bitrate": 2205907,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ }
+}

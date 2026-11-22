@@ -1,0 +1,810 @@
+{
+ "at": "2026-11-22T21:09:03.304Z",
+ "projects": [
+  {
+   "id": "e60cb174a1e8",
+   "name": "gd-v1",
+   "path": "E:\\AI Faceless Video Automation\\gd-v1",
+   "root": "E:\\AI Faceless Video Automation",
+   "rootType": "container",
+   "title": "Gukesh vs Ding, World Championship 2024",
+   "family": "code",
+   "render": {
+    "family": "code",
+    "fps": null,
+    "chunkFrames": null,
+    "chunkSec": null,
+    "supportsOnly": false,
+    "script": "render.mjs",
+    "w": null,
+    "h": null
+   },
+   "status": "review",
+   "statusAuto": false,
+   "meta": {
+    "title": "Gukesh vs Ding, World Championship 2024",
+    "status": "review",
+    "transcript": {
+     "file": "words.json",
+     "offset": 0
+    },
+    "render": {
+     "script": "render.mjs",
+     "workers": 4,
+     "env": {
+      "DUR": "49.22"
+     }
+    }
+   },
+   "sizes": {
+    "total": 25737230,
+    "output": 23832308,
+    "chunk": 0,
+    "oldChunk": 0,
+    "part": 0,
+    "profile": 0,
+    "snap": 0,
+    "audio": 810222,
+    "other": 1094700
+   },
+   "outputs": [
+    {
+     "path": "E:\\AI Faceless Video Automation\\gd-v1\\out\\final.mp4",
+     "rel": "out\\final.mp4",
+     "name": "final.mp4",
+     "size": 11718385,
+     "mtime": 1795381422610.8054,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 49.83,
+     "bitrate": 1881161,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true,
+     "dupOf": "E:\\AI Faceless Video Automation\\BT Channel Videos\\Gukesh_vs_Ding_World_Championship_2024.mp4"
+    },
+    {
+     "path": "E:\\AI Faceless Video Automation\\gd-v1\\out\\silent.mp4",
+     "rel": "out\\silent.mp4",
+     "name": "silent.mp4",
+     "size": 12113923,
+     "mtime": 1795353608329.1047,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 49.83,
+     "bitrate": 1944658,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    }
+   ],
+   "latest": "out\\final.mp4",
+   "filmDur": 49.83,
+   "finalSize": 11718385,
+   "notesOpen": 0,
+   "notesTotal": 0,
+   "versions": 0,
+   "counts": {
+    "chunks": 0,
+    "snaps": 0,
+    "files": 29
+   },
+   "updated": 1795381422610.8054
+  },
+  {
+   "id": "b21933b1aa11",
+   "name": "sc-v1",
+   "path": "E:\\AI Faceless Video Automation\\sc-v1",
+   "root": "E:\\AI Faceless Video Automation",
+   "rootType": "container",
+   "title": "Sindarov vs Caruana, Candidates 2026",
+   "family": "code",
+   "render": {
+    "family": "code",
+    "fps": null,
+    "chunkFrames": null,
+    "chunkSec": null,
+    "supportsOnly": false,
+    "script": "render.mjs",
+    "w": null,
+    "h": null
+   },
+   "status": "review",
+   "statusAuto": false,
+   "meta": {
+    "title": "Sindarov vs Caruana, Candidates 2026",
+    "status": "review",
+    "transcript": {
+     "file": "words.json",
+     "offset": 0
+    },
+    "render": {
+     "script": "render.mjs",
+     "workers": 4,
+     "env": {
+      "DUR": "52.78"
+     }
+    }
+   },
+   "sizes": {
+    "total": 32264432,
+    "output": 29906925,
+    "chunk": 0,
+    "oldChunk": 0,
+    "part": 0,
+    "profile": 0,
+    "snap": 0,
+    "audio": 840558,
+    "other": 1516949
+   },
+   "outputs": [
+    {
+     "path": "E:\\AI Faceless Video Automation\\sc-v1\\out\\final.mp4",
+     "rel": "out\\final.mp4",
+     "name": "final.mp4",
+     "size": 14729583,
+     "mtime": 1795381420985.9834,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 53.42,
+     "bitrate": 2205907,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true,
+     "dupOf": "E:\\AI Faceless Video Automation\\BT Channel Videos\\Sindarov_vs_Caruana_Candidates_2026.mp4"
+    },
+    {
+     "path": "E:\\AI Faceless Video Automation\\sc-v1\\out\\silent.mp4",
+     "rel": "out\\silent.mp4",
+     "name": "silent.mp4",
+     "size": 15177342,
+     "mtime": 1795378476783.6807,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 53.42,
+     "bitrate": 2272964,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    }
+   ],
+   "latest": "out\\final.mp4",
+   "filmDur": 53.42,
+   "finalSize": 14729583,
+   "notesOpen": 0,
+   "notesTotal": 0,
+   "versions": 0,
+   "counts": {
+    "chunks": 0,
+    "snaps": 0,
+    "files": 32
+   },
+   "updated": 1795381420985.9834
+  },
+  {
+   "id": "1b8ad3d3f663",
+   "name": "sindarov_vs_caruana_candidates_2026",
+   "path": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "root": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "rootType": "media",
+   "group": "sindarov_vs_caruana_candidates_2026",
+   "groupFiles": [
+    "Sindarov_vs_Caruana_Candidates_2026.mp4"
+   ],
+   "family": "media",
+   "title": "sindarov_vs_caruana_candidates_2026",
+   "render": {
+    "family": "media"
+   },
+   "status": "published",
+   "meta": {},
+   "sizes": {
+    "total": 14729583,
+    "output": 14729583
+   },
+   "outputs": [
+    {
+     "path": "E:\\AI Faceless Video Automation\\BT Channel Videos\\Sindarov_vs_Caruana_Candidates_2026.mp4",
+     "rel": "Sindarov_vs_Caruana_Candidates_2026.mp4",
+     "name": "Sindarov_vs_Caruana_Candidates_2026.mp4",
+     "size": 14729583,
+     "mtime": 1795378490961.3198,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 53.42,
+     "bitrate": 2205907,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    }
+   ],
+   "latest": "Sindarov_vs_Caruana_Candidates_2026.mp4",
+   "finalSize": 14729583,
+   "notesOpen": 0,
+   "notesTotal": 0,
+   "versions": 0,
+   "counts": {
+    "files": 1
+   },
+   "updated": 1795378490961.3198
+  },
+  {
+   "id": "8c484ca266ee",
+   "name": "gukesh_vs_ding_world_championship_2024",
+   "path": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "root": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "rootType": "media",
+   "group": "gukesh_vs_ding_world_championship_2024",
+   "groupFiles": [
+    "Gukesh_vs_Ding_World_Championship_2024.mp4"
+   ],
+   "family": "media",
+   "title": "gukesh_vs_ding_world_championship_2024",
+   "render": {
+    "family": "media"
+   },
+   "status": "published",
+   "meta": {},
+   "sizes": {
+    "total": 11718385,
+    "output": 11718385
+   },
+   "outputs": [
+    {
+     "path": "E:\\AI Faceless Video Automation\\BT Channel Videos\\Gukesh_vs_Ding_World_Championship_2024.mp4",
+     "rel": "Gukesh_vs_Ding_World_Championship_2024.mp4",
+     "name": "Gukesh_vs_Ding_World_Championship_2024.mp4",
+     "size": 11718385,
+     "mtime": 1795353650213.3218,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 49.83,
+     "bitrate": 1881161,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    }
+   ],
+   "latest": "Gukesh_vs_Ding_World_Championship_2024.mp4",
+   "finalSize": 11718385,
+   "notesOpen": 0,
+   "notesTotal": 0,
+   "versions": 0,
+   "counts": {
+    "files": 1
+   },
+   "updated": 1795353650213.3218
+  },
+  {
+   "id": "aaebba2b6e39",
+   "name": "carlsen_vs_gukesh_2025",
+   "path": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "root": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "rootType": "media",
+   "group": "carlsen_vs_gukesh_2025",
+   "groupFiles": [
+    "Carlsen_vs_Gukesh_2025.mp4"
+   ],
+   "family": "media",
+   "title": "carlsen_vs_gukesh_2025",
+   "render": {
+    "family": "media"
+   },
+   "status": "published",
+   "meta": {},
+   "sizes": {
+    "total": 13567903,
+    "output": 13567903
+   },
+   "outputs": [
+    {
+     "path": "E:\\AI Faceless Video Automation\\BT Channel Videos\\Carlsen_vs_Gukesh_2025.mp4",
+     "rel": "Carlsen_vs_Gukesh_2025.mp4",
+     "name": "Carlsen_vs_Gukesh_2025.mp4",
+     "size": 13567903,
+     "mtime": 1795233141773.728,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 54.38,
+     "bitrate": 1996062,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    }
+   ],
+   "latest": "Carlsen_vs_Gukesh_2025.mp4",
+   "finalSize": 13567903,
+   "notesOpen": 0,
+   "notesTotal": 0,
+   "versions": 0,
+   "counts": {
+    "files": 1
+   },
+   "updated": 1795233141773.728
+  },
+  {
+   "id": "0208a01c8fb9",
+   "name": "kasparov_topalov_1999",
+   "path": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "root": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "rootType": "media",
+   "group": "kasparov_topalov_1999",
+   "groupFiles": [
+    "Kasparov_Topalov_1999.mp4"
+   ],
+   "family": "media",
+   "title": "kasparov_topalov_1999",
+   "render": {
+    "family": "media"
+   },
+   "status": "published",
+   "meta": {},
+   "sizes": {
+    "total": 13891885,
+    "output": 13891885
+   },
+   "outputs": [
+    {
+     "path": "E:\\AI Faceless Video Automation\\BT Channel Videos\\Kasparov_Topalov_1999.mp4",
+     "rel": "Kasparov_Topalov_1999.mp4",
+     "name": "Kasparov_Topalov_1999.mp4",
+     "size": 13891885,
+     "mtime": 1795138186066.1501,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 57.35,
+     "bitrate": 1937737,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    }
+   ],
+   "latest": "Kasparov_Topalov_1999.mp4",
+   "finalSize": 13891885,
+   "notesOpen": 0,
+   "notesTotal": 0,
+   "versions": 0,
+   "counts": {
+    "files": 1
+   },
+   "updated": 1795138186066.1501
+  },
+  {
+   "id": "e34cc046eca2",
+   "name": "morphy_opera_game_1858",
+   "path": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "root": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "rootType": "media",
+   "group": "morphy_opera_game_1858",
+   "groupFiles": [
+    "Morphy_Opera_Game_1858.mp4"
+   ],
+   "family": "media",
+   "title": "morphy_opera_game_1858",
+   "render": {
+    "family": "media"
+   },
+   "status": "published",
+   "meta": {},
+   "sizes": {
+    "total": 14680290,
+    "output": 14680290
+   },
+   "outputs": [
+    {
+     "path": "E:\\AI Faceless Video Automation\\BT Channel Videos\\Morphy_Opera_Game_1858.mp4",
+     "rel": "Morphy_Opera_Game_1858.mp4",
+     "name": "Morphy_Opera_Game_1858.mp4",
+     "size": 14680290,
+     "mtime": 1795137335999.3235,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 57.45,
+     "bitrate": 2044395,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    }
+   ],
+   "latest": "Morphy_Opera_Game_1858.mp4",
+   "finalSize": 14680290,
+   "notesOpen": 0,
+   "notesTotal": 0,
+   "versions": 0,
+   "counts": {
+    "files": 1
+   },
+   "updated": 1795137335999.3235
+  },
+  {
+   "id": "51a143b8201a",
+   "name": "immortal_game_anderssen_vs_kieseritzky",
+   "path": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "root": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "rootType": "media",
+   "group": "immortal_game_anderssen_vs_kieseritzky",
+   "groupFiles": [
+    "Immortal_Game_Anderssen_vs_Kieseritzky.mp4"
+   ],
+   "family": "media",
+   "title": "immortal_game_anderssen_vs_kieseritzky",
+   "render": {
+    "family": "media"
+   },
+   "status": "published",
+   "meta": {},
+   "sizes": {
+    "total": 19174178,
+    "output": 19174178
+   },
+   "outputs": [
+    {
+     "path": "E:\\AI Faceless Video Automation\\BT Channel Videos\\Immortal_Game_Anderssen_vs_Kieseritzky.mp4",
+     "rel": "Immortal_Game_Anderssen_vs_Kieseritzky.mp4",
+     "name": "Immortal_Game_Anderssen_vs_Kieseritzky.mp4",
+     "size": 19174178,
+     "mtime": 1794993021212.6833,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 58.56,
+     "bitrate": 2619378,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    }
+   ],
+   "latest": "Immortal_Game_Anderssen_vs_Kieseritzky.mp4",
+   "finalSize": 19174178,
+   "notesOpen": 0,
+   "notesTotal": 0,
+   "versions": 0,
+   "counts": {
+    "files": 1
+   },
+   "updated": 1794993021212.6833
+  },
+  {
+   "id": "687681a4fb65",
+   "name": "byrne-v3",
+   "path": "E:\\AI Faceless Video Automation\\byrne-v3",
+   "root": "E:\\AI Faceless Video Automation",
+   "rootType": "container",
+   "title": "byrne-v3",
+   "family": "other",
+   "render": {
+    "family": null,
+    "fps": null,
+    "chunkFrames": null,
+    "chunkSec": null,
+    "supportsOnly": false,
+    "script": null,
+    "w": null,
+    "h": null
+   },
+   "status": "review",
+   "statusAuto": true,
+   "meta": {},
+   "sizes": {
+    "total": 80278800,
+    "output": 34746915,
+    "chunk": 0,
+    "oldChunk": 0,
+    "part": 0,
+    "profile": 0,
+    "snap": 0,
+    "audio": 938779,
+    "other": 44593106
+   },
+   "outputs": [
+    {
+     "path": "E:\\AI Faceless Video Automation\\byrne-v3\\out\\final.mp4",
+     "rel": "out\\final.mp4",
+     "name": "final.mp4",
+     "size": 16894309,
+     "mtime": 1794991955730.198,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 59.53,
+     "bitrate": 2270231,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    },
+    {
+     "path": "E:\\AI Faceless Video Automation\\byrne-v3\\out\\silent.mp4",
+     "rel": "out\\silent.mp4",
+     "name": "silent.mp4",
+     "size": 17852606,
+     "mtime": 1794991949161.813,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 59.54,
+     "bitrate": 2398684,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    }
+   ],
+   "latest": "out\\final.mp4",
+   "filmDur": 59.54,
+   "finalSize": 16894309,
+   "notesOpen": 0,
+   "notesTotal": 0,
+   "versions": 0,
+   "counts": {
+    "chunks": 0,
+    "snaps": 0,
+    "files": 34
+   },
+   "updated": 1794991957349.202
+  },
+  {
+   "id": "2866ee388d11",
+   "name": "byrne_vs_fischer",
+   "path": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "root": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "rootType": "media",
+   "group": "byrne_vs_fischer",
+   "groupFiles": [
+    "Byrne_vs_Fischer_v3.mp4"
+   ],
+   "family": "media",
+   "title": "byrne_vs_fischer",
+   "render": {
+    "family": "media"
+   },
+   "status": "published",
+   "meta": {},
+   "sizes": {
+    "total": 16894309,
+    "output": 16894309
+   },
+   "outputs": [
+    {
+     "path": "E:\\AI Faceless Video Automation\\BT Channel Videos\\Byrne_vs_Fischer_v3.mp4",
+     "rel": "Byrne_vs_Fischer_v3.mp4",
+     "name": "Byrne_vs_Fischer_v3.mp4",
+     "size": 16894309,
+     "mtime": 1794991955897.315,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 59.53,
+     "bitrate": 2270231,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true,
+     "dupOf": "E:\\AI Faceless Video Automation\\byrne-v3\\out\\final.mp4"
+    }
+   ],
+   "latest": "Byrne_vs_Fischer_v3.mp4",
+   "finalSize": 16894309,
+   "notesOpen": 0,
+   "notesTotal": 0,
+   "versions": 0,
+   "counts": {
+    "files": 1
+   },
+   "updated": 1794991955897.315
+  },
+  {
+   "id": "48c9b098467b",
+   "name": "witty-alien-v3",
+   "path": "E:\\AI Faceless Video Automation\\witty-alien-v3",
+   "root": "E:\\AI Faceless Video Automation",
+   "rootType": "container",
+   "title": "witty-alien-v3",
+   "family": "other",
+   "render": {
+    "family": null,
+    "fps": null,
+    "chunkFrames": null,
+    "chunkSec": null,
+    "supportsOnly": false,
+    "script": null,
+    "w": null,
+    "h": null
+   },
+   "status": "review",
+   "statusAuto": true,
+   "meta": {},
+   "sizes": {
+    "total": 29522483,
+    "output": 12654114,
+    "chunk": 0,
+    "oldChunk": 0,
+    "part": 0,
+    "profile": 0,
+    "snap": 0,
+    "audio": 848082,
+    "other": 16020287
+   },
+   "outputs": [
+    {
+     "path": "E:\\AI Faceless Video Automation\\witty-alien-v3\\out\\v3_1080_raw.mp4",
+     "rel": "out\\v3_1080_raw.mp4",
+     "name": "v3_1080_raw.mp4",
+     "size": 5196889,
+     "mtime": 1794986791387.2158,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 53.89,
+     "bitrate": 771509,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    },
+    {
+     "path": "E:\\AI Faceless Video Automation\\witty-alien-v3\\out\\v3_final_720.mp4",
+     "rel": "out\\v3_final_720.mp4",
+     "name": "v3_final_720.mp4",
+     "size": 3292032,
+     "mtime": 1794986708725.4084,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 53.87,
+     "bitrate": 488915,
+     "w": 720,
+     "h": 1280,
+     "fps": 30,
+     "audio": true,
+     "dupOf": "E:\\AI Faceless Video Automation\\BT Channel Videos\\Witty_Alien_vs_Carlsen_v3.mp4"
+    },
+    {
+     "path": "E:\\AI Faceless Video Automation\\witty-alien-v3\\out\\v3_raw.mp4",
+     "rel": "out\\v3_raw.mp4",
+     "name": "v3_raw.mp4",
+     "size": 4165193,
+     "mtime": 1794985261223.0876,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 53.89,
+     "bitrate": 618348,
+     "w": 720,
+     "h": 1280,
+     "fps": 30,
+     "audio": true
+    }
+   ],
+   "latest": "out\\v3_1080_raw.mp4",
+   "filmDur": 53.89,
+   "finalSize": 5196889,
+   "notesOpen": 0,
+   "notesTotal": 0,
+   "versions": 0,
+   "counts": {
+    "chunks": 0,
+    "snaps": 0,
+    "files": 28
+   },
+   "updated": 1794986791387.2158
+  },
+  {
+   "id": "d7e7e6f13819",
+   "name": "witty_alien_vs_carlsen",
+   "path": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "root": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "rootType": "media",
+   "group": "witty_alien_vs_carlsen",
+   "groupFiles": [
+    "Witty_Alien_vs_Carlsen_v3.mp4"
+   ],
+   "family": "media",
+   "title": "witty_alien_vs_carlsen",
+   "render": {
+    "family": "media"
+   },
+   "status": "published",
+   "meta": {},
+   "sizes": {
+    "total": 3292032,
+    "output": 3292032
+   },
+   "outputs": [
+    {
+     "path": "E:\\AI Faceless Video Automation\\BT Channel Videos\\Witty_Alien_vs_Carlsen_v3.mp4",
+     "rel": "Witty_Alien_vs_Carlsen_v3.mp4",
+     "name": "Witty_Alien_vs_Carlsen_v3.mp4",
+     "size": 3292032,
+     "mtime": 1794985268408.441,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 53.87,
+     "bitrate": 488915,
+     "w": 720,
+     "h": 1280,
+     "fps": 30,
+     "audio": true
+    }
+   ],
+   "latest": "Witty_Alien_vs_Carlsen_v3.mp4",
+   "finalSize": 3292032,
+   "notesOpen": 0,
+   "notesTotal": 0,
+   "versions": 0,
+   "counts": {
+    "files": 1
+   },
+   "updated": 1794985268408.441
+  },
+  {
+   "id": "e3c0ff91894d",
+   "name": "garry kasparov vs deep blue",
+   "path": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "root": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "rootType": "media",
+   "group": "garry kasparov vs deep blue",
+   "groupFiles": [
+    "Garry Kasparov vs Deep Blue.mp4"
+   ],
+   "family": "media",
+   "title": "garry kasparov vs deep blue",
+   "render": {
+    "family": "media"
+   },
+   "status": "published",
+   "meta": {},
+   "sizes": {
+    "total": 5989043,
+    "output": 5989043
+   },
+   "outputs": [
+    {
+     "path": "E:\\AI Faceless Video Automation\\BT Channel Videos\\Garry Kasparov vs Deep Blue.mp4",
+     "rel": "Garry Kasparov vs Deep Blue.mp4",
+     "name": "Garry Kasparov vs Deep Blue.mp4",
+     "size": 5989043,
+     "mtime": 1794252348088.1135,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 60.1,
+     "bitrate": 797210,
+     "w": 720,
+     "h": 1280,
+     "fps": 30,
+     "audio": true
+    }
+   ],
+   "latest": "Garry Kasparov vs Deep Blue.mp4",
+   "finalSize": 5989043,
+   "notesOpen": 0,
+   "notesTotal": 0,
+   "versions": 0,
+   "counts": {
+    "files": 1
+   },
+   "updated": 1794252348088.1135
+  }
+ ]
+}

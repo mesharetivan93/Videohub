@@ -1,0 +1,15 @@
+{
+ "key": "C:\\Users\\Admid-PC\\AppData\\Local\\Microsoft\\WinGet\\Links\\ffmpeg.exe|231078400|1795143112000",
+ "v": {
+  "available": [
+   "qsv",
+   "x264"
+  ],
+  "best": "qsv",
+  "gpus": [
+   "NVIDIA GeForce GTX 1050",
+   "Intel(R) HD Graphics 630"
+  ],
+  "at": "2026-11-22T21:01:49.516Z"
+ }
+}

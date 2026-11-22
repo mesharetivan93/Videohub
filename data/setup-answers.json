@@ -1,0 +1,11 @@
+{
+  "agents": [
+    "claude"
+  ],
+  "watch-found": "no",
+  "gpu-encoder": "yes",
+  "global-rule": "no",
+  "shortcut": "yes",
+  "startup": "no",
+  "example": "no"
+}
