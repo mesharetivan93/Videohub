@@ -24,11 +24,11 @@
   }
  },
  "e:\\ai faceless video automation\\sc-v1\\out\\silent.mp4": {
-  "sig": "15177342:1795378476784",
+  "sig": "53567528:1795382154712",
   "info": {
    "ok": true,
    "dur": 53.42,
-   "bitrate": 2272964,
+   "bitrate": 8022293,
    "w": 1080,
    "h": 1920,
    "fps": 30,
@@ -168,11 +168,11 @@
   }
  },
  "e:\\ai faceless video automation\\bt channel videos\\sindarov_vs_caruana_candidates_2026.mp4": {
-  "sig": "14729583:1795378490961",
+  "sig": "53119769:1795382157974",
   "info": {
    "ok": true,
    "dur": 53.42,
-   "bitrate": 2205907,
+   "bitrate": 7955236,
    "w": 1080,
    "h": 1920,
    "fps": 30,
@@ -204,11 +204,455 @@
   }
  },
  "e:\\ai faceless video automation\\sc-v1\\out\\final.mp4": {
-  "sig": "14729583:1795381420986",
+  "sig": "53119769:1795382157974",
+  "info": {
+   "ok": true,
+   "dur": 53.42,
+   "bitrate": 7955236,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\sc-v1\\out\\final_v1_before-review.mp4": {
+  "sig": "14729583:1795381965458",
   "info": {
    "ok": true,
    "dur": 53.42,
    "bitrate": 2205907,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\bt channel videos\\youngest_world_chess_champions_top5.mp4": {
+  "sig": "52322265:1795394771142",
+  "info": {
+   "ok": true,
+   "dur": 52.4,
+   "bitrate": 7988300,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\yw-v1\\out\\final.mp4": {
+  "sig": "52322265:1795386330090",
+  "info": {
+   "ok": true,
+   "dur": 52.4,
+   "bitrate": 7988300,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\yw-v1\\out\\silent.mp4": {
+  "sig": "53647003:1795386327640",
+  "info": {
+   "ok": true,
+   "dur": 53.5,
+   "bitrate": 8021382,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\gc-v1\\out\\final.mp4": {
+  "sig": "51781727:1795467753040",
+  "info": {
+   "ok": true,
+   "dur": 47.29,
+   "bitrate": 8759930,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\gc-v1\\out\\silent.mp4": {
+  "sig": "53190431:1795467749936",
+  "info": {
+   "ok": true,
+   "dur": 48.41,
+   "bitrate": 8790838,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\bt channel videos\\gold_coins_move_marshall_1912.mp4": {
+  "sig": "51783800:1795468127726",
+  "info": {
+   "ok": true,
+   "dur": 47.29,
+   "bitrate": 8760280,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\yw-v1\\out\\final_v1_before-retention.mp4": {
+  "sig": "57557636:1795385659348",
+  "info": {
+   "ok": true,
+   "dur": 57.07,
+   "bitrate": 8068827,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\gc-v1\\final_v2.mp4": {
+  "sig": "51783800:1795468083849",
+  "info": {
+   "ok": true,
+   "dur": 47.29,
+   "bitrate": 8760280,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\gc-v1\\render\\video.mp4": {
+  "sig": "53192691:1795468082409",
+  "info": {
+   "ok": true,
+   "dur": 48.41,
+   "bitrate": 8791211,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\wb-v1\\wb_v1.mp4": {
+  "sig": "59710432:1795491955495",
+  "info": {
+   "ok": true,
+   "dur": 58.76,
+   "bitrate": 8129868,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\wb-v1\\render\\video.mp4": {
+  "sig": "60689135:1795493675425",
+  "info": {
+   "ok": true,
+   "dur": 59.67,
+   "bitrate": 8136727,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\wb-v1\\wb_v2.mp4": {
+  "sig": "59638335:1795492384101",
+  "info": {
+   "ok": true,
+   "dur": 58.76,
+   "bitrate": 8120052,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\bt channel videos\\world_championship_blunders_top5.mp4": {
+  "sig": "59520529:1795493736251",
+  "info": {
+   "ok": true,
+   "dur": 58.76,
+   "bitrate": 8104012,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\wb-v1\\wb_v3.mp4": {
+  "sig": "59524841:1795493285780",
+  "info": {
+   "ok": true,
+   "dur": 58.76,
+   "bitrate": 8104599,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\wb-v1\\wb_v4.mp4": {
+  "sig": "59520529:1795493677345",
+  "info": {
+   "ok": true,
+   "dur": 58.76,
+   "bitrate": 8104012,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\bm-v1\\bm_v1.mp4": {
+  "sig": "60484465:1795576327427",
+  "info": {
+   "ok": true,
+   "dur": 59.94,
+   "bitrate": 8073246,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\bm-v1\\render\\video.mp4": {
+  "sig": "61635429:1795577720869",
+  "info": {
+   "ok": true,
+   "dur": 60.89,
+   "bitrate": 8098558,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\bm-v1\\bm_v2.mp4": {
+  "sig": "60404531:1795577030525",
+  "info": {
+   "ok": true,
+   "dur": 59.94,
+   "bitrate": 8062576,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\bm-v1\\bm_v3.mp4": {
+  "sig": "60484534:1795577722717",
+  "info": {
+   "ok": true,
+   "dur": 59.94,
+   "bitrate": 8073255,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\bt channel videos\\brilliant_world_championship_moves_top5.mp4": {
+  "sig": "60484534:1795577779510",
+  "info": {
+   "ok": true,
+   "dur": 59.94,
+   "bitrate": 8073255,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\tt-v1\\out\\final.mp4": {
+  "sig": "26756148:1795773045320",
+  "info": {
+   "ok": true,
+   "dur": 39.3,
+   "bitrate": 5446544,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\tt-v1\\out\\silent.mp4": {
+  "sig": "27083785:1795773022956",
+  "info": {
+   "ok": true,
+   "dur": 39.32,
+   "bitrate": 5510808,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\bt channel videos\\top_5_chess_traps_that_look_legal.mp4": {
+  "sig": "59078366:1795928724346",
+  "info": {
+   "ok": true,
+   "dur": 60,
+   "bitrate": 7877115,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\traps-v1\\out\\final.mp4": {
+  "sig": "59078366:1795928724346",
+  "info": {
+   "ok": true,
+   "dur": 60,
+   "bitrate": 7877115,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\traps-v1\\out\\silent.mp4": {
+  "sig": "61084159:1795928634667",
+  "info": {
+   "ok": true,
+   "dur": 60.01,
+   "bitrate": 8143106,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\traps-v1\\audio\\voice.wav": {
+  "sig": "5760078:1795890827508",
+  "info": {
+   "ok": false,
+   "dur": 60,
+   "bitrate": 768010,
+   "w": 0,
+   "h": 0,
+   "fps": 0,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\traps-v1\\audio\\music.wav": {
+  "sig": "5760044:1795891810514",
+  "info": {
+   "ok": false,
+   "dur": 60,
+   "bitrate": 768005,
+   "w": 0,
+   "h": 0,
+   "fps": 0,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\traps-v1\\audio\\sfx.wav": {
+  "sig": "5760044:1795891806307",
+  "info": {
+   "ok": false,
+   "dur": 60,
+   "bitrate": 768005,
+   "w": 0,
+   "h": 0,
+   "fps": 0,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\traps-v1\\out\\final_loud.mp4": {
+  "sig": "59568436:1795900936799",
+  "info": {
+   "ok": true,
+   "dur": 60,
+   "bitrate": 7942458,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\videohub\\films\\traps-v1\\video\\final.mp4": {
+  "sig": "59568561:1795901066051",
+  "info": {
+   "ok": true,
+   "dur": 60,
+   "bitrate": 7942474,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\videohub\\films\\traps-v1\\audio\\mix.wav": {
+  "sig": "960813:1795901065532",
+  "info": {
+   "ok": false,
+   "dur": 60,
+   "bitrate": 128108,
+   "w": 0,
+   "h": 0,
+   "fps": 0,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\cr-v1\\cr_v1.mp4": {
+  "sig": "44006827:1795964250528",
+  "info": {
+   "ok": true,
+   "dur": 58.49,
+   "bitrate": 6019047,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\cr-v1\\render\\video.mp4": {
+  "sig": "62173386:1795965441424",
+  "info": {
+   "ok": true,
+   "dur": 58.99,
+   "bitrate": 8432195,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\cr-v1\\cr_v2.mp4": {
+  "sig": "61937755:1795964519813",
+  "info": {
+   "ok": true,
+   "dur": 59.4,
+   "bitrate": 8341785,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\bt channel videos\\top_5_chess_rules_most_players_dont_know.mp4": {
+  "sig": "61937755:1795964560586",
+  "info": {
+   "ok": true,
+   "dur": 59.4,
+   "bitrate": 8341785,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\cr-v1\\cr_v3.mp4": {
+  "sig": "61684702:1795965443303",
+  "info": {
+   "ok": true,
+   "dur": 58.93,
+   "bitrate": 8373489,
    "w": 1080,
    "h": 1920,
    "fps": 30,

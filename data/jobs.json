@@ -1,1 +1,519 @@
-[]
+[
+ {
+  "id": "jmwtr03rk-452fba43",
+  "project": "e7ba1996c41d",
+  "projectName": "The Gold Coins Move, Marshall 1912",
+  "path": "E:\\AI Faceless Video Automation\\gc-v1",
+  "mode": "full",
+  "state": "failed",
+  "createdAt": "2026-11-23T20:58:38.482Z",
+  "session": {
+   "title": "Claude"
+  },
+  "notes": [],
+  "env": {
+   "DUR": "47.79"
+  },
+  "workers": 4,
+  "progress": 0,
+  "dur": 47.79,
+  "ramNote": "Programs using RAM: VS Code 2.0 GB. Closing them during rendering can speed up the render and keep your computer responsive (the user decides what to close).",
+  "waiting": null,
+  "startedAt": "2026-11-23T20:58:39.099Z",
+  "log": "E:\\AI Faceless Video Automation\\gc-v1\\render\\videohub-jmwtr03rk-452fba43.log",
+  "progressAt": 1795467753478,
+  "phase": "concat",
+  "phaseStartedAt": 1795467753439,
+  "phaseSeconds": {
+   "prepare": 0.005,
+   "render": 234.326,
+   "validate": 0.002
+  },
+  "pid": 17152,
+  "error": "Joining the chunks failed: [in#0 @ 000002420e163e40] Error opening input: Invalid data found when processing input\r\nError opening input file E:\\AI Faceless Video Automation\\gc-v1\\render\\list.txt.\r\nError opening input files: Invalid data found when processing input\r\n",
+  "finishedAt": "2026-11-23T21:02:33.916Z"
+ },
+ {
+  "id": "jmwtr6h5w-163a5220",
+  "project": "e7ba1996c41d",
+  "projectName": "The Gold Coins Move, Marshall 1912",
+  "path": "E:\\AI Faceless Video Automation\\gc-v1",
+  "mode": "full",
+  "state": "done",
+  "createdAt": "2026-11-23T21:03:35.780Z",
+  "session": {
+   "title": "Claude"
+  },
+  "notes": [],
+  "env": {
+   "DUR": "47.79"
+  },
+  "workers": 4,
+  "progress": 1,
+  "dur": 47.79,
+  "ramNote": "Programs using RAM: VS Code 1.9 GB (free RAM 4.6 GB). Closing them during rendering can speed up the render and keep your computer responsive (the user decides what to close).",
+  "waiting": null,
+  "startedAt": "2026-11-23T21:03:36.337Z",
+  "log": "E:\\AI Faceless Video Automation\\gc-v1\\render\\videohub-jmwtr6h5w-163a5220.log",
+  "progressAt": 1795468084011,
+  "phase": "done",
+  "phaseStartedAt": 1795468084011,
+  "phaseSeconds": {
+   "prepare": 0.004,
+   "render": 265.524,
+   "validate": 0.004,
+   "concat": 0.584,
+   "audio": 1.399,
+   "register": 0.153
+  },
+  "pid": 19120,
+  "linkedTo": "E:\\VideoHub\\outputs\\2026-11-24\\2026-11-24 The Gold Coins Move, Marshall 1912 v2.mp4",
+  "output": "final_v2.mp4",
+  "outputPath": "E:\\AI Faceless Video Automation\\gc-v1\\final_v2.mp4",
+  "version": 2,
+  "finishedAt": "2026-11-23T21:08:04.013Z",
+  "durationSec": 268
+ },
+ {
+  "id": "jmwu5crdx-8a135d20",
+  "project": "96c06097aa26",
+  "projectName": "Top 5 World Championship blunders",
+  "path": "E:\\AI Faceless Video Automation\\wb-v1",
+  "mode": "full",
+  "state": "done",
+  "createdAt": "2026-11-24T03:40:23.591Z",
+  "session": {
+   "title": "Claude"
+  },
+  "notes": [],
+  "env": {
+   "DUR": "59.06"
+  },
+  "workers": 4,
+  "progress": 1,
+  "dur": 59.06,
+  "ramNote": "Programs using RAM: python 3.1 GB, VS Code 2.0 GB, Brave 1.9 GB. Closing them during rendering can speed up the render and keep your computer responsive (the user decides what to close).",
+  "waiting": null,
+  "startedAt": "2026-11-24T03:40:24.542Z",
+  "log": "E:\\AI Faceless Video Automation\\wb-v1\\render\\videohub-jmwu5crdx-8a135d20.log",
+  "progressAt": 1795491955669,
+  "phase": "done",
+  "phaseStartedAt": 1795491955669,
+  "phaseSeconds": {
+   "prepare": 0.005,
+   "render": 327.995,
+   "validate": 0.003,
+   "concat": 0.765,
+   "audio": 2.193,
+   "register": 0.157
+  },
+  "pid": 7672,
+  "linkedTo": "E:\\VideoHub\\outputs\\2026-11-24\\2026-11-24 Top 5 World Championship blunders v1.mp4",
+  "output": "wb_v1.mp4",
+  "outputPath": "E:\\AI Faceless Video Automation\\wb-v1\\wb_v1.mp4",
+  "version": 1,
+  "finishedAt": "2026-11-24T03:45:55.671Z",
+  "durationSec": 331
+ },
+ {
+  "id": "jmwu5mgwd-4c7d7a7e",
+  "project": "96c06097aa26",
+  "projectName": "Top 5 World Championship blunders",
+  "path": "E:\\AI Faceless Video Automation\\wb-v1",
+  "mode": "full",
+  "state": "done",
+  "createdAt": "2026-11-24T03:47:56.557Z",
+  "session": {
+   "title": "Claude"
+  },
+  "notes": [],
+  "env": {
+   "DUR": "59.06"
+  },
+  "workers": 4,
+  "progress": 1,
+  "dur": 59.06,
+  "ramNote": "Programs using RAM: VS Code 2.0 GB, Brave 2.0 GB (free RAM 4.8 GB). Closing them during rendering can speed up the render and keep your computer responsive (the user decides what to close).",
+  "waiting": null,
+  "startedAt": "2026-11-24T03:47:57.198Z",
+  "log": "E:\\AI Faceless Video Automation\\wb-v1\\render\\videohub-jmwu5mgwd-4c7d7a7e.log",
+  "progressAt": 1795492384309,
+  "phase": "done",
+  "phaseStartedAt": 1795492384309,
+  "phaseSeconds": {
+   "prepare": 0.005,
+   "render": 304.268,
+   "validate": 0.003,
+   "concat": 0.642,
+   "audio": 1.994,
+   "register": 0.191
+  },
+  "pid": 25028,
+  "linkedTo": "E:\\VideoHub\\outputs\\2026-11-24\\2026-11-24 Top 5 World Championship blunders v2.mp4",
+  "output": "wb_v2.mp4",
+  "outputPath": "E:\\AI Faceless Video Automation\\wb-v1\\wb_v2.mp4",
+  "version": 2,
+  "finishedAt": "2026-11-24T03:53:04.312Z",
+  "durationSec": 307
+ },
+ {
+  "id": "jmwu65wp5-823f211c",
+  "project": "96c06097aa26",
+  "projectName": "Top 5 World Championship blunders",
+  "path": "E:\\AI Faceless Video Automation\\wb-v1",
+  "mode": "full",
+  "state": "done",
+  "createdAt": "2026-11-24T04:03:03.498Z",
+  "session": {
+   "title": "Claude"
+  },
+  "notes": [],
+  "env": {
+   "DUR": "59.06"
+  },
+  "workers": 4,
+  "progress": 1,
+  "dur": 59.06,
+  "ramNote": "Programs using RAM: Brave 2.0 GB, VS Code 2.0 GB. Closing them during rendering can speed up the render and keep your computer responsive (the user decides what to close).",
+  "waiting": null,
+  "startedAt": "2026-11-24T04:03:04.060Z",
+  "log": "E:\\AI Faceless Video Automation\\wb-v1\\render\\videohub-jmwu65wp5-823f211c.log",
+  "progressAt": 1795493285926,
+  "phase": "done",
+  "phaseStartedAt": 1795493285926,
+  "phaseSeconds": {
+   "prepare": 0.006,
+   "render": 299.473,
+   "validate": 0.004,
+   "concat": 0.633,
+   "audio": 1.604,
+   "register": 0.138
+  },
+  "pid": 17536,
+  "linkedTo": "E:\\VideoHub\\outputs\\2026-11-24\\2026-11-24 Top 5 World Championship blunders v3.mp4",
+  "output": "wb_v3.mp4",
+  "outputPath": "E:\\AI Faceless Video Automation\\wb-v1\\wb_v3.mp4",
+  "version": 3,
+  "finishedAt": "2026-11-24T04:08:05.929Z",
+  "durationSec": 302
+ },
+ {
+  "id": "jmwu6e56c-bb88981f",
+  "project": "96c06097aa26",
+  "projectName": "Top 5 World Championship blunders",
+  "path": "E:\\AI Faceless Video Automation\\wb-v1",
+  "mode": "full",
+  "state": "done",
+  "createdAt": "2026-11-24T04:09:27.732Z",
+  "session": {
+   "title": "Claude"
+  },
+  "notes": [],
+  "env": {
+   "DUR": "59.06"
+  },
+  "workers": 4,
+  "progress": 1,
+  "dur": 59.06,
+  "ramNote": "Programs using RAM: VS Code 2.0 GB, Brave 2.0 GB (free RAM 5.1 GB). Closing them during rendering can speed up the render and keep your computer responsive (the user decides what to close).",
+  "waiting": null,
+  "startedAt": "2026-11-24T04:09:28.304Z",
+  "log": "E:\\AI Faceless Video Automation\\wb-v1\\render\\videohub-jmwu6e56c-bb88981f.log",
+  "progressAt": 1795493677527,
+  "phase": "done",
+  "phaseStartedAt": 1795493677527,
+  "phaseSeconds": {
+   "prepare": 0.005,
+   "render": 306.503,
+   "validate": 0.003,
+   "concat": 0.613,
+   "audio": 1.919,
+   "register": 0.172
+  },
+  "pid": 16992,
+  "linkedTo": "E:\\VideoHub\\outputs\\2026-11-24\\2026-11-24 Top 5 World Championship blunders v4.mp4",
+  "output": "wb_v4.mp4",
+  "outputPath": "E:\\AI Faceless Video Automation\\wb-v1\\wb_v4.mp4",
+  "version": 4,
+  "finishedAt": "2026-11-24T04:14:37.529Z",
+  "durationSec": 309
+ },
+ {
+  "id": "jmwvjdikj-919021a2",
+  "project": "367c4c0e215b",
+  "projectName": "Top 5 brilliant World Championship moves",
+  "path": "E:\\AI Faceless Video Automation\\bm-v1",
+  "mode": "full",
+  "state": "done",
+  "createdAt": "2026-11-25T03:00:39.621Z",
+  "session": {
+   "title": "Claude"
+  },
+  "notes": [],
+  "env": {
+   "DUR": "60.24"
+  },
+  "workers": 4,
+  "progress": 1,
+  "dur": 60.24,
+  "ramNote": "Programs using RAM: python 6.0 GB, Brave 2.9 GB, Chrome (browser) 1.8 GB. Closing them during rendering can speed up the render and keep your computer responsive (the user decides what to close).",
+  "waiting": null,
+  "startedAt": "2026-11-25T03:00:40.606Z",
+  "log": "E:\\AI Faceless Video Automation\\bm-v1\\render\\videohub-jmwvjdikj-919021a2.log",
+  "progressAt": 1795576328473,
+  "phase": "done",
+  "phaseStartedAt": 1795576328473,
+  "phaseSeconds": {
+   "prepare": 0.005,
+   "render": 683.221,
+   "validate": 0.004,
+   "concat": 1.167,
+   "audio": 2.432,
+   "register": 1.03
+  },
+  "pid": 13840,
+  "linkedTo": "E:\\VideoHub\\outputs\\2026-11-25\\2026-11-25 Top 5 brilliant World Championship moves v1.mp4",
+  "output": "bm_v1.mp4",
+  "outputPath": "E:\\AI Faceless Video Automation\\bm-v1\\bm_v1.mp4",
+  "version": 1,
+  "finishedAt": "2026-11-25T03:12:08.490Z",
+  "durationSec": 688
+ },
+ {
+  "id": "jmwvjtyf4-75d8d303",
+  "project": "367c4c0e215b",
+  "projectName": "Top 5 brilliant World Championship moves",
+  "path": "E:\\AI Faceless Video Automation\\bm-v1",
+  "mode": "full",
+  "state": "done",
+  "createdAt": "2026-11-25T03:13:26.656Z",
+  "session": {
+   "title": "Claude"
+  },
+  "notes": [],
+  "env": {
+   "DUR": "60.24"
+  },
+  "workers": 4,
+  "progress": 1,
+  "dur": 60.24,
+  "ramNote": "Programs using RAM: Brave 3.4 GB, Chrome (browser) 1.5 GB (free RAM 4.1 GB). Closing them during rendering can speed up the render and keep your computer responsive (the user decides what to close).",
+  "waiting": null,
+  "startedAt": "2026-11-25T03:13:27.611Z",
+  "log": "E:\\AI Faceless Video Automation\\bm-v1\\render\\videohub-jmwvjtyf4-75d8d303.log",
+  "progressAt": 1795577030652,
+  "phase": "done",
+  "phaseStartedAt": 1795577030652,
+  "phaseSeconds": {
+   "prepare": 0.008,
+   "render": 620.689,
+   "validate": 0.063,
+   "concat": 0.613,
+   "audio": 1.543,
+   "register": 0.118
+  },
+  "pid": 18392,
+  "linkedTo": "E:\\VideoHub\\outputs\\2026-11-25\\2026-11-25 Top 5 brilliant World Championship moves v2.mp4",
+  "output": "bm_v2.mp4",
+  "outputPath": "E:\\AI Faceless Video Automation\\bm-v1\\bm_v2.mp4",
+  "version": 2,
+  "finishedAt": "2026-11-25T03:23:50.655Z",
+  "durationSec": 623
+ },
+ {
+  "id": "jmwvk92fl-d8cc5477",
+  "project": "367c4c0e215b",
+  "projectName": "Top 5 brilliant World Championship moves",
+  "path": "E:\\AI Faceless Video Automation\\bm-v1",
+  "mode": "full",
+  "state": "done",
+  "createdAt": "2026-11-25T03:25:11.697Z",
+  "session": {
+   "title": "Claude"
+  },
+  "notes": [],
+  "env": {
+   "DUR": "60.24"
+  },
+  "workers": 4,
+  "progress": 1,
+  "dur": 60.24,
+  "ramNote": "Programs using RAM: Brave 3.4 GB (free RAM 4.2 GB). Closing them during rendering can speed up the render and keep your computer responsive (the user decides what to close).",
+  "waiting": null,
+  "startedAt": "2026-11-25T03:25:12.231Z",
+  "log": "E:\\AI Faceless Video Automation\\bm-v1\\render\\videohub-jmwvk92fl-d8cc5477.log",
+  "progressAt": 1795577722880,
+  "phase": "done",
+  "phaseStartedAt": 1795577722880,
+  "phaseSeconds": {
+   "prepare": 0.005,
+   "render": 607.879,
+   "validate": 0.101,
+   "concat": 0.656,
+   "audio": 1.849,
+   "register": 0.153
+  },
+  "pid": 18256,
+  "linkedTo": "E:\\VideoHub\\outputs\\2026-11-25\\2026-11-25 Top 5 brilliant World Championship moves v3.mp4",
+  "output": "bm_v3.mp4",
+  "outputPath": "E:\\AI Faceless Video Automation\\bm-v1\\bm_v3.mp4",
+  "version": 3,
+  "finishedAt": "2026-11-25T03:35:22.883Z",
+  "durationSec": 611
+ },
+ {
+  "id": "jmx1db2cr-74b8ce71",
+  "project": "72ab934edef8",
+  "projectName": "traps-v1",
+  "path": "E:\\AI Faceless Video Automation\\traps-v1",
+  "mode": "full",
+  "state": "failed",
+  "createdAt": "2026-11-29T04:57:24.653Z",
+  "session": {
+   "title": "Claude"
+  },
+  "notes": [],
+  "env": {},
+  "workers": 1,
+  "progress": 0,
+  "dur": null,
+  "ramNote": "Programs using RAM: VS Code 2.0 GB. Closing them during rendering can speed up the render and keep your computer responsive (the user decides what to close).",
+  "waiting": null,
+  "startedAt": "2026-11-29T04:57:25.296Z",
+  "log": "E:\\AI Faceless Video Automation\\traps-v1\\render\\videohub-jmx1db2cr-74b8ce71.log",
+  "progressAt": 1795928724903,
+  "phase": "concat",
+  "phaseStartedAt": 1795928724868,
+  "phaseSeconds": {
+   "prepare": 0.006,
+   "render": 479.555,
+   "validate": 0.004
+  },
+  "pid": 16620,
+  "error": "Joining the chunks failed: [in#0 @ 0000015709bb49c0] Error opening input: Invalid data found when processing input\r\nError opening input file E:\\AI Faceless Video Automation\\traps-v1\\render\\list.txt.\r\nError opening input files: Invalid data found when processing input\r\n",
+  "finishedAt": "2026-11-29T05:05:24.961Z"
+ },
+ {
+  "id": "jmx1yoel7-402a59b6",
+  "project": "7527f07309ea",
+  "projectName": "Top 5 Chess Rules Most Players Don't Know",
+  "path": "E:\\AI Faceless Video Automation\\cr-v1",
+  "mode": "full",
+  "state": "done",
+  "createdAt": "2026-11-29T14:55:38.973Z",
+  "session": {
+   "title": "Claude"
+  },
+  "notes": [],
+  "env": {
+   "DUR": "59.4"
+  },
+  "workers": 4,
+  "progress": 1,
+  "dur": 59.4,
+  "ramNote": "Programs using RAM: VS Code 2.2 GB, Brave 2.2 GB. Closing them during rendering can speed up the render and keep your computer responsive (the user decides what to close).",
+  "waiting": null,
+  "startedAt": "2026-11-29T14:55:39.901Z",
+  "log": "E:\\AI Faceless Video Automation\\cr-v1\\render\\videohub-jmx1yoel7-402a59b6.log",
+  "progressAt": 1795964250738,
+  "phase": "done",
+  "phaseStartedAt": 1795964250738,
+  "phaseSeconds": {
+   "prepare": 0.008,
+   "render": 106.127,
+   "validate": 0.004,
+   "concat": 0.61,
+   "audio": 3.879,
+   "register": 0.197
+  },
+  "pid": 1548,
+  "linkedTo": "E:\\VideoHub\\outputs\\2026-11-29\\2026-11-29 Top 5 Chess Rules Most Players Don't Know v1.mp4",
+  "output": "cr_v1.mp4",
+  "outputPath": "E:\\AI Faceless Video Automation\\cr-v1\\cr_v1.mp4",
+  "version": 1,
+  "finishedAt": "2026-11-29T14:57:30.740Z",
+  "durationSec": 111
+ },
+ {
+  "id": "jmx1ytzwe-4d8a900b",
+  "project": "7527f07309ea",
+  "projectName": "Top 5 Chess Rules Most Players Don't Know",
+  "path": "E:\\AI Faceless Video Automation\\cr-v1",
+  "mode": "full",
+  "state": "done",
+  "createdAt": "2026-11-29T14:59:59.870Z",
+  "session": {
+   "title": "Claude"
+  },
+  "notes": [],
+  "env": {
+   "DUR": "59.4"
+  },
+  "workers": 4,
+  "progress": 1,
+  "dur": 59.4,
+  "ramNote": "Programs using RAM: VS Code 2.2 GB, Brave 2.2 GB (free RAM 5.4 GB). Closing them during rendering can speed up the render and keep your computer responsive (the user decides what to close).",
+  "waiting": null,
+  "startedAt": "2026-11-29T15:00:00.511Z",
+  "log": "E:\\AI Faceless Video Automation\\cr-v1\\render\\videohub-jmx1ytzwe-4d8a900b.log",
+  "progressAt": 1795964520003,
+  "phase": "done",
+  "phaseStartedAt": 1795964520003,
+  "phaseSeconds": {
+   "prepare": 0.007,
+   "render": 116.562,
+   "validate": 0.004,
+   "concat": 0.632,
+   "audio": 2.098,
+   "register": 0.181
+  },
+  "pid": 7188,
+  "linkedTo": "E:\\VideoHub\\outputs\\2026-11-29\\2026-11-29 Top 5 Chess Rules Most Players Don't Know v2.mp4",
+  "output": "cr_v2.mp4",
+  "outputPath": "E:\\AI Faceless Video Automation\\cr-v1\\cr_v2.mp4",
+  "version": 2,
+  "finishedAt": "2026-11-29T15:02:00.006Z",
+  "durationSec": 119
+ },
+ {
+  "id": "jmx1zdufo-75d094e8",
+  "project": "7527f07309ea",
+  "projectName": "Top 5 Chess Rules Most Players Don't Know",
+  "path": "E:\\AI Faceless Video Automation\\cr-v1",
+  "mode": "full",
+  "state": "done",
+  "createdAt": "2026-11-29T15:15:25.910Z",
+  "session": {
+   "title": "Claude"
+  },
+  "notes": [],
+  "env": {
+   "DUR": "58.92"
+  },
+  "workers": 4,
+  "progress": 1,
+  "dur": 58.92,
+  "ramNote": "Programs using RAM: python 2.4 GB, Brave 2.3 GB, VS Code 2.3 GB. Closing them during rendering can speed up the render and keep your computer responsive (the user decides what to close).",
+  "waiting": null,
+  "startedAt": "2026-11-29T15:15:26.460Z",
+  "log": "E:\\AI Faceless Video Automation\\cr-v1\\render\\videohub-jmx1zdufo-75d094e8.log",
+  "progressAt": 1795965443453,
+  "phase": "done",
+  "phaseStartedAt": 1795965443453,
+  "phaseSeconds": {
+   "prepare": 0.006,
+   "render": 114.277,
+   "validate": 0.004,
+   "concat": 0.679,
+   "audio": 1.876,
+   "register": 0.143
+  },
+  "pid": 12828,
+  "linkedTo": "E:\\VideoHub\\outputs\\2026-11-29\\2026-11-29 Top 5 Chess Rules Most Players Don't Know v3.mp4",
+  "output": "cr_v3.mp4",
+  "outputPath": "E:\\AI Faceless Video Automation\\cr-v1\\cr_v3.mp4",
+  "version": 3,
+  "finishedAt": "2026-11-29T15:17:23.456Z",
+  "durationSec": 117
+ }
+]

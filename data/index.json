@@ -1,6 +1,1383 @@
 {
- "at": "2026-11-22T21:09:03.304Z",
+ "at": "2026-11-29T15:15:17.159Z",
  "projects": [
+  {
+   "id": "7527f07309ea",
+   "name": "cr-v1",
+   "path": "E:\\AI Faceless Video Automation\\cr-v1",
+   "root": "E:\\AI Faceless Video Automation",
+   "rootType": "container",
+   "family": "code",
+   "title": "Top 5 Chess Rules Most Players Don't Know",
+   "render": {
+    "family": "code",
+    "fps": null,
+    "chunkFrames": null,
+    "chunkSec": null,
+    "supportsOnly": false,
+    "script": "render.mjs",
+    "w": null,
+    "h": null
+   },
+   "status": "review",
+   "statusAuto": false,
+   "meta": {
+    "title": "Top 5 Chess Rules Most Players Don't Know",
+    "status": "review",
+    "render": {
+     "script": "render.mjs",
+     "workers": 4,
+     "env": {
+      "DUR": "58.92"
+     },
+     "mux": [
+      "-y",
+      "-i",
+      "{video}",
+      "-i",
+      "audio/mix.wav",
+      "-map",
+      "0:v",
+      "-map",
+      "1:a",
+      "-af",
+      "apad",
+      "-c:v",
+      "copy",
+      "-c:a",
+      "aac",
+      "-b:a",
+      "256k",
+      "-ar",
+      "48000",
+      "-shortest",
+      "{out}"
+     ]
+    },
+    "updated": "2026-11-29T15:17:48.740Z",
+    "transcript": {
+     "file": "words.json",
+     "offset": 0
+    }
+   },
+   "sizes": {
+    "total": 490284294,
+    "output": 229802670,
+    "chunk": 62173048,
+    "oldChunk": 106748532,
+    "part": 0,
+    "profile": 0,
+    "snap": 9009074,
+    "audio": 81088727,
+    "other": 1462243
+   },
+   "outputs": [
+    {
+     "path": "E:\\AI Faceless Video Automation\\cr-v1\\cr_v3.mp4",
+     "rel": "cr_v3.mp4",
+     "name": "cr_v3.mp4",
+     "size": 61684702,
+     "mtime": 1795965443302.8816,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 58.93,
+     "bitrate": 8373489,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    },
+    {
+     "path": "E:\\AI Faceless Video Automation\\cr-v1\\render\\video.mp4",
+     "rel": "render\\video.mp4",
+     "name": "video.mp4",
+     "size": 62173386,
+     "mtime": 1795965441423.713,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 58.99,
+     "bitrate": 8432195,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    },
+    {
+     "path": "E:\\AI Faceless Video Automation\\cr-v1\\cr_v2.mp4",
+     "rel": "cr_v2.mp4",
+     "name": "cr_v2.mp4",
+     "size": 61937755,
+     "mtime": 1795964519812.917,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 59.4,
+     "bitrate": 8341785,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    },
+    {
+     "path": "E:\\AI Faceless Video Automation\\cr-v1\\cr_v1.mp4",
+     "rel": "cr_v1.mp4",
+     "name": "cr_v1.mp4",
+     "size": 44006827,
+     "mtime": 1795964250528.0784,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 58.49,
+     "bitrate": 6019047,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    }
+   ],
+   "latest": "cr_v3.mp4",
+   "filmDur": 59.4,
+   "finalSize": 61684702,
+   "notesOpen": 0,
+   "notesTotal": 4,
+   "versions": 3,
+   "counts": {
+    "chunks": 1,
+    "snaps": 62,
+    "files": 116
+   },
+   "updated": 1795965468741.0703
+  },
+  {
+   "id": "399f5ed5cabf",
+   "name": "top_5_chess_rules_most_players_dont_know",
+   "path": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "root": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "rootType": "media",
+   "group": "top_5_chess_rules_most_players_dont_know",
+   "groupFiles": [
+    "Top_5_Chess_Rules_Most_Players_Dont_Know.mp4"
+   ],
+   "family": "media",
+   "title": "top_5_chess_rules_most_players_dont_know",
+   "render": {
+    "family": "media"
+   },
+   "status": "published",
+   "meta": {},
+   "sizes": {
+    "total": 61937755,
+    "output": 61937755
+   },
+   "outputs": [
+    {
+     "path": "E:\\AI Faceless Video Automation\\BT Channel Videos\\Top_5_Chess_Rules_Most_Players_Dont_Know.mp4",
+     "rel": "Top_5_Chess_Rules_Most_Players_Dont_Know.mp4",
+     "name": "Top_5_Chess_Rules_Most_Players_Dont_Know.mp4",
+     "size": 61937755,
+     "mtime": 1795964560586.4521,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 59.4,
+     "bitrate": 8341785,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true,
+     "dupOf": "E:\\AI Faceless Video Automation\\cr-v1\\cr_v2.mp4"
+    }
+   ],
+   "latest": "Top_5_Chess_Rules_Most_Players_Dont_Know.mp4",
+   "finalSize": 61937755,
+   "notesOpen": 0,
+   "notesTotal": 0,
+   "versions": 0,
+   "counts": {
+    "files": 1
+   },
+   "updated": 1795964560586.4521
+  },
+  {
+   "id": "72ab934edef8",
+   "name": "traps-v1",
+   "path": "E:\\AI Faceless Video Automation\\traps-v1",
+   "root": "E:\\AI Faceless Video Automation",
+   "rootType": "container",
+   "title": "traps-v1",
+   "family": "code",
+   "render": {
+    "family": "code",
+    "fps": null,
+    "chunkFrames": null,
+    "chunkSec": null,
+    "supportsOnly": false,
+    "script": "render.mjs",
+    "w": null,
+    "h": null
+   },
+   "status": "review",
+   "statusAuto": true,
+   "meta": {},
+   "sizes": {
+    "total": 404298536,
+    "output": 179730961,
+    "chunk": 0,
+    "oldChunk": 0,
+    "part": 0,
+    "profile": 0,
+    "snap": 843719,
+    "audio": 223490100,
+    "other": 233756
+   },
+   "outputs": [
+    {
+     "path": "E:\\AI Faceless Video Automation\\traps-v1\\out\\final.mp4",
+     "rel": "out\\final.mp4",
+     "name": "final.mp4",
+     "size": 59078366,
+     "mtime": 1795928724345.8164,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 60,
+     "bitrate": 7877115,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    },
+    {
+     "path": "E:\\AI Faceless Video Automation\\traps-v1\\out\\silent.mp4",
+     "rel": "out\\silent.mp4",
+     "name": "silent.mp4",
+     "size": 61084159,
+     "mtime": 1795928634667.3618,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 60.01,
+     "bitrate": 8143106,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    },
+    {
+     "path": "E:\\AI Faceless Video Automation\\traps-v1\\out\\final_loud.mp4",
+     "rel": "out\\final_loud.mp4",
+     "name": "final_loud.mp4",
+     "size": 59568436,
+     "mtime": 1795900936799.3345,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 60,
+     "bitrate": 7942458,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    }
+   ],
+   "latest": "out\\final.mp4",
+   "filmDur": 60.01,
+   "finalSize": 59078366,
+   "notesOpen": 0,
+   "notesTotal": 2,
+   "versions": 0,
+   "counts": {
+    "chunks": 0,
+    "snaps": 1,
+    "files": 50
+   },
+   "updated": 1795928747067.23
+  },
+  {
+   "id": "68167631bff3",
+   "name": "top_5_chess_traps_that_look_legal",
+   "path": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "root": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "rootType": "media",
+   "group": "top_5_chess_traps_that_look_legal",
+   "groupFiles": [
+    "Top_5_Chess_Traps_That_Look_Legal.mp4"
+   ],
+   "family": "media",
+   "title": "top_5_chess_traps_that_look_legal",
+   "render": {
+    "family": "media"
+   },
+   "status": "published",
+   "meta": {},
+   "sizes": {
+    "total": 59078366,
+    "output": 59078366
+   },
+   "outputs": [
+    {
+     "path": "E:\\AI Faceless Video Automation\\BT Channel Videos\\Top_5_Chess_Traps_That_Look_Legal.mp4",
+     "rel": "Top_5_Chess_Traps_That_Look_Legal.mp4",
+     "name": "Top_5_Chess_Traps_That_Look_Legal.mp4",
+     "size": 59078366,
+     "mtime": 1795928724345.8164,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 60,
+     "bitrate": 7877115,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true,
+     "dupOf": "E:\\AI Faceless Video Automation\\traps-v1\\out\\final.mp4"
+    }
+   ],
+   "latest": "Top_5_Chess_Traps_That_Look_Legal.mp4",
+   "finalSize": 59078366,
+   "notesOpen": 0,
+   "notesTotal": 0,
+   "versions": 0,
+   "counts": {
+    "files": 1
+   },
+   "updated": 1795928724345.8164
+  },
+  {
+   "id": "5fd2e7c1d9bc",
+   "name": "traps-v1",
+   "path": "E:\\VideoHub\\films\\traps-v1",
+   "root": "E:\\VideoHub\\films",
+   "rootType": "container",
+   "title": "traps-v1",
+   "family": "A",
+   "render": {
+    "family": "A",
+    "fps": 30,
+    "chunkFrames": 60,
+    "chunkSec": 2,
+    "supportsOnly": true,
+    "script": "render.js",
+    "w": 1920,
+    "h": 1080
+   },
+   "status": "review",
+   "statusAuto": true,
+   "meta": {},
+   "sizes": {
+    "total": 60563742,
+    "output": 59568561,
+    "chunk": 0,
+    "oldChunk": 0,
+    "part": 0,
+    "profile": 0,
+    "snap": 0,
+    "audio": 960813,
+    "other": 34368
+   },
+   "outputs": [
+    {
+     "path": "E:\\VideoHub\\films\\traps-v1\\video\\final.mp4",
+     "rel": "video\\final.mp4",
+     "name": "final.mp4",
+     "size": 59568561,
+     "mtime": 1795901066050.835,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 60,
+     "bitrate": 7942474,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    }
+   ],
+   "latest": "video\\final.mp4",
+   "filmDur": 60,
+   "finalSize": 59568561,
+   "notesOpen": 0,
+   "notesTotal": 0,
+   "versions": 0,
+   "counts": {
+    "chunks": 0,
+    "snaps": 0,
+    "files": 9
+   },
+   "updated": 1795901102208.3687
+  },
+  {
+   "id": "78014b4ac21e",
+   "name": "tt-v1",
+   "path": "E:\\AI Faceless Video Automation\\tt-v1",
+   "root": "E:\\AI Faceless Video Automation",
+   "rootType": "container",
+   "title": "tt-v1",
+   "family": "code",
+   "render": {
+    "family": "code",
+    "fps": null,
+    "chunkFrames": null,
+    "chunkSec": null,
+    "supportsOnly": false,
+    "script": "render.mjs",
+    "w": null,
+    "h": null
+   },
+   "status": "in-progress",
+   "statusAuto": true,
+   "meta": {},
+   "sizes": {
+    "total": 60793,
+    "output": 0,
+    "chunk": 0,
+    "oldChunk": 0,
+    "part": 0,
+    "profile": 0,
+    "snap": 0,
+    "audio": 0,
+    "other": 60793
+   },
+   "outputs": [],
+   "latest": null,
+   "filmDur": null,
+   "finalSize": 0,
+   "notesOpen": 0,
+   "notesTotal": 0,
+   "versions": 0,
+   "counts": {
+    "chunks": 0,
+    "snaps": 0,
+    "files": 7
+   },
+   "updated": 1795872636890.1885,
+   "emptyNote": "no video · has code (not rendered yet, or its video was deleted)"
+  },
+  {
+   "id": "367c4c0e215b",
+   "name": "bm-v1",
+   "path": "E:\\AI Faceless Video Automation\\bm-v1",
+   "root": "E:\\AI Faceless Video Automation",
+   "rootType": "container",
+   "title": "Top 5 brilliant World Championship moves",
+   "family": "code",
+   "render": {
+    "family": "code",
+    "fps": null,
+    "chunkFrames": null,
+    "chunkSec": null,
+    "supportsOnly": false,
+    "script": "render.mjs",
+    "w": null,
+    "h": null
+   },
+   "status": "review",
+   "statusAuto": false,
+   "meta": {
+    "title": "Top 5 brilliant World Championship moves",
+    "status": "review",
+    "transcript": {
+     "file": "words.json",
+     "offset": 0
+    },
+    "render": {
+     "script": "render.mjs",
+     "workers": 4,
+     "env": {
+      "DUR": "60.24"
+     },
+     "mux": [
+      "-y",
+      "-i",
+      "{video}",
+      "-i",
+      "audio/mix.wav",
+      "-map",
+      "0:v",
+      "-map",
+      "1:a",
+      "-c:v",
+      "copy",
+      "-c:a",
+      "aac",
+      "-b:a",
+      "256k",
+      "-ar",
+      "48000",
+      "-shortest",
+      "{out}"
+     ]
+    }
+   },
+   "sizes": {
+    "total": 500426527,
+    "output": 243008959,
+    "chunk": 61635091,
+    "oldChunk": 123193697,
+    "part": 0,
+    "profile": 0,
+    "snap": 0,
+    "audio": 63632701,
+    "other": 8956079
+   },
+   "outputs": [
+    {
+     "path": "E:\\AI Faceless Video Automation\\bm-v1\\bm_v3.mp4",
+     "rel": "bm_v3.mp4",
+     "name": "bm_v3.mp4",
+     "size": 60484534,
+     "mtime": 1795577722717.4353,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 59.94,
+     "bitrate": 8073255,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    },
+    {
+     "path": "E:\\AI Faceless Video Automation\\bm-v1\\render\\video.mp4",
+     "rel": "render\\video.mp4",
+     "name": "video.mp4",
+     "size": 61635429,
+     "mtime": 1795577720868.9302,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 60.89,
+     "bitrate": 8098558,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    },
+    {
+     "path": "E:\\AI Faceless Video Automation\\bm-v1\\bm_v2.mp4",
+     "rel": "bm_v2.mp4",
+     "name": "bm_v2.mp4",
+     "size": 60404531,
+     "mtime": 1795577030524.6338,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 59.94,
+     "bitrate": 8062576,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    },
+    {
+     "path": "E:\\AI Faceless Video Automation\\bm-v1\\bm_v1.mp4",
+     "rel": "bm_v1.mp4",
+     "name": "bm_v1.mp4",
+     "size": 60484465,
+     "mtime": 1795576327426.9192,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 59.94,
+     "bitrate": 8073246,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    }
+   ],
+   "latest": "bm_v3.mp4",
+   "filmDur": 60.89,
+   "finalSize": 60484534,
+   "notesOpen": 0,
+   "notesTotal": 2,
+   "versions": 3,
+   "counts": {
+    "chunks": 1,
+    "snaps": 0,
+    "files": 66
+   },
+   "updated": 1795577779544.0552
+  },
+  {
+   "id": "2e657b3cac11",
+   "name": "brilliant_world_championship_moves_top5",
+   "path": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "root": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "rootType": "media",
+   "group": "brilliant_world_championship_moves_top5",
+   "groupFiles": [
+    "Brilliant_World_Championship_Moves_Top5.mp4"
+   ],
+   "family": "media",
+   "title": "brilliant_world_championship_moves_top5",
+   "render": {
+    "family": "media"
+   },
+   "status": "published",
+   "meta": {},
+   "sizes": {
+    "total": 60484534,
+    "output": 60484534
+   },
+   "outputs": [
+    {
+     "path": "E:\\AI Faceless Video Automation\\BT Channel Videos\\Brilliant_World_Championship_Moves_Top5.mp4",
+     "rel": "Brilliant_World_Championship_Moves_Top5.mp4",
+     "name": "Brilliant_World_Championship_Moves_Top5.mp4",
+     "size": 60484534,
+     "mtime": 1795577779509.622,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 59.94,
+     "bitrate": 8073255,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true,
+     "dupOf": "E:\\AI Faceless Video Automation\\bm-v1\\bm_v3.mp4"
+    }
+   ],
+   "latest": "Brilliant_World_Championship_Moves_Top5.mp4",
+   "finalSize": 60484534,
+   "notesOpen": 0,
+   "notesTotal": 0,
+   "versions": 0,
+   "counts": {
+    "files": 1
+   },
+   "updated": 1795577779509.622
+  },
+  {
+   "id": "18ff8ab369fb",
+   "name": "world_championship_blunders_top5",
+   "path": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "root": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "rootType": "media",
+   "group": "world_championship_blunders_top5",
+   "groupFiles": [
+    "World_Championship_Blunders_Top5.mp4"
+   ],
+   "family": "media",
+   "title": "world_championship_blunders_top5",
+   "render": {
+    "family": "media"
+   },
+   "status": "published",
+   "meta": {},
+   "sizes": {
+    "total": 59520529,
+    "output": 59520529
+   },
+   "outputs": [
+    {
+     "path": "E:\\AI Faceless Video Automation\\BT Channel Videos\\World_Championship_Blunders_Top5.mp4",
+     "rel": "World_Championship_Blunders_Top5.mp4",
+     "name": "World_Championship_Blunders_Top5.mp4",
+     "size": 59520529,
+     "mtime": 1795493736251.0312,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 58.76,
+     "bitrate": 8104012,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true,
+     "dupOf": "E:\\AI Faceless Video Automation\\wb-v1\\wb_v4.mp4"
+    }
+   ],
+   "latest": "World_Championship_Blunders_Top5.mp4",
+   "finalSize": 59520529,
+   "notesOpen": 0,
+   "notesTotal": 0,
+   "versions": 0,
+   "counts": {
+    "files": 1
+   },
+   "updated": 1795493736251.0312
+  },
+  {
+   "id": "96c06097aa26",
+   "name": "wb-v1",
+   "path": "E:\\AI Faceless Video Automation\\wb-v1",
+   "root": "E:\\AI Faceless Video Automation",
+   "rootType": "container",
+   "title": "Top 5 World Championship blunders",
+   "family": "code",
+   "render": {
+    "family": "code",
+    "fps": null,
+    "chunkFrames": null,
+    "chunkSec": null,
+    "supportsOnly": false,
+    "script": "render.mjs",
+    "w": null,
+    "h": null
+   },
+   "status": "review",
+   "statusAuto": false,
+   "meta": {
+    "title": "Top 5 World Championship blunders",
+    "status": "review",
+    "transcript": {
+     "file": "words.json",
+     "offset": 0
+    },
+    "render": {
+     "script": "render.mjs",
+     "workers": 4,
+     "env": {
+      "DUR": "59.06"
+     },
+     "mux": [
+      "-y",
+      "-i",
+      "{video}",
+      "-i",
+      "audio/mix.wav",
+      "-map",
+      "0:v",
+      "-map",
+      "1:a",
+      "-c:v",
+      "copy",
+      "-c:a",
+      "aac",
+      "-b:a",
+      "256k",
+      "-ar",
+      "48000",
+      "-shortest",
+      "{out}"
+     ]
+    }
+   },
+   "sizes": {
+    "total": 612070848,
+    "output": 299083272,
+    "chunk": 60688840,
+    "oldChunk": 182478918,
+    "part": 0,
+    "profile": 0,
+    "snap": 0,
+    "audio": 58984785,
+    "other": 10835033
+   },
+   "outputs": [
+    {
+     "path": "E:\\AI Faceless Video Automation\\wb-v1\\wb_v4.mp4",
+     "rel": "wb_v4.mp4",
+     "name": "wb_v4.mp4",
+     "size": 59520529,
+     "mtime": 1795493677344.6628,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 58.76,
+     "bitrate": 8104012,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    },
+    {
+     "path": "E:\\AI Faceless Video Automation\\wb-v1\\render\\video.mp4",
+     "rel": "render\\video.mp4",
+     "name": "video.mp4",
+     "size": 60689135,
+     "mtime": 1795493675425.3633,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 59.67,
+     "bitrate": 8136727,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    },
+    {
+     "path": "E:\\AI Faceless Video Automation\\wb-v1\\wb_v3.mp4",
+     "rel": "wb_v3.mp4",
+     "name": "wb_v3.mp4",
+     "size": 59524841,
+     "mtime": 1795493285780.3213,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 58.76,
+     "bitrate": 8104599,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    },
+    {
+     "path": "E:\\AI Faceless Video Automation\\wb-v1\\wb_v2.mp4",
+     "rel": "wb_v2.mp4",
+     "name": "wb_v2.mp4",
+     "size": 59638335,
+     "mtime": 1795492384100.991,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 58.76,
+     "bitrate": 8120052,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    },
+    {
+     "path": "E:\\AI Faceless Video Automation\\wb-v1\\wb_v1.mp4",
+     "rel": "wb_v1.mp4",
+     "name": "wb_v1.mp4",
+     "size": 59710432,
+     "mtime": 1795491955494.9949,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 58.76,
+     "bitrate": 8129868,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    }
+   ],
+   "latest": "wb_v4.mp4",
+   "filmDur": 59.67,
+   "finalSize": 59520529,
+   "notesOpen": 0,
+   "notesTotal": 5,
+   "versions": 4,
+   "counts": {
+    "chunks": 1,
+    "snaps": 0,
+    "files": 68
+   },
+   "updated": 1795493728130.475
+  },
+  {
+   "id": "8f124183efe1",
+   "name": "gold_coins_move_marshall_1912",
+   "path": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "root": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "rootType": "media",
+   "group": "gold_coins_move_marshall_1912",
+   "groupFiles": [
+    "Gold_Coins_Move_Marshall_1912.mp4"
+   ],
+   "family": "media",
+   "title": "gold_coins_move_marshall_1912",
+   "render": {
+    "family": "media"
+   },
+   "status": "published",
+   "meta": {},
+   "sizes": {
+    "total": 51783800,
+    "output": 51783800
+   },
+   "outputs": [
+    {
+     "path": "E:\\AI Faceless Video Automation\\BT Channel Videos\\Gold_Coins_Move_Marshall_1912.mp4",
+     "rel": "Gold_Coins_Move_Marshall_1912.mp4",
+     "name": "Gold_Coins_Move_Marshall_1912.mp4",
+     "size": 51783800,
+     "mtime": 1795468127725.7112,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 47.29,
+     "bitrate": 8760280,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true,
+     "dupOf": "E:\\AI Faceless Video Automation\\gc-v1\\final_v2.mp4"
+    }
+   ],
+   "latest": "Gold_Coins_Move_Marshall_1912.mp4",
+   "finalSize": 51783800,
+   "notesOpen": 0,
+   "notesTotal": 0,
+   "versions": 0,
+   "counts": {
+    "files": 1
+   },
+   "updated": 1795468127725.7112
+  },
+  {
+   "id": "e7ba1996c41d",
+   "name": "gc-v1",
+   "path": "E:\\AI Faceless Video Automation\\gc-v1",
+   "root": "E:\\AI Faceless Video Automation",
+   "rootType": "container",
+   "title": "The Gold Coins Move, Marshall 1912",
+   "family": "code",
+   "render": {
+    "family": "code",
+    "fps": null,
+    "chunkFrames": null,
+    "chunkSec": null,
+    "supportsOnly": false,
+    "script": "render.mjs",
+    "w": null,
+    "h": null
+   },
+   "status": "review",
+   "statusAuto": false,
+   "meta": {
+    "title": "The Gold Coins Move, Marshall 1912",
+    "status": "review",
+    "transcript": {
+     "file": "words.json",
+     "offset": 0
+    },
+    "render": {
+     "script": "render.mjs",
+     "workers": 4,
+     "env": {
+      "DUR": "47.79"
+     },
+     "mux": [
+      "-y",
+      "-i",
+      "{video}",
+      "-i",
+      "audio/mix.wav",
+      "-map",
+      "0:v",
+      "-map",
+      "1:a",
+      "-c:v",
+      "copy",
+      "-c:a",
+      "aac",
+      "-b:a",
+      "256k",
+      "-ar",
+      "48000",
+      "-shortest",
+      "{out}"
+     ]
+    },
+    "updated": "2026-11-23T20:44:57.182Z"
+   },
+   "sizes": {
+    "total": 316590216,
+    "output": 209948649,
+    "chunk": 53192439,
+    "oldChunk": 0,
+    "part": 0,
+    "profile": 0,
+    "snap": 0,
+    "audio": 48188555,
+    "other": 5260573
+   },
+   "outputs": [
+    {
+     "path": "E:\\AI Faceless Video Automation\\gc-v1\\final_v2.mp4",
+     "rel": "final_v2.mp4",
+     "name": "final_v2.mp4",
+     "size": 51783800,
+     "mtime": 1795468083848.7866,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 47.29,
+     "bitrate": 8760280,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    },
+    {
+     "path": "E:\\AI Faceless Video Automation\\gc-v1\\render\\video.mp4",
+     "rel": "render\\video.mp4",
+     "name": "video.mp4",
+     "size": 53192691,
+     "mtime": 1795468082408.6953,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 48.41,
+     "bitrate": 8791211,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    },
+    {
+     "path": "E:\\AI Faceless Video Automation\\gc-v1\\out\\final.mp4",
+     "rel": "out\\final.mp4",
+     "name": "final.mp4",
+     "size": 51781727,
+     "mtime": 1795467753040.467,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 47.29,
+     "bitrate": 8759930,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    },
+    {
+     "path": "E:\\AI Faceless Video Automation\\gc-v1\\out\\silent.mp4",
+     "rel": "out\\silent.mp4",
+     "name": "silent.mp4",
+     "size": 53190431,
+     "mtime": 1795467749936.3772,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 48.41,
+     "bitrate": 8790838,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    }
+   ],
+   "latest": "final_v2.mp4",
+   "filmDur": 48.41,
+   "finalSize": 51783800,
+   "notesOpen": 0,
+   "notesTotal": 3,
+   "versions": 1,
+   "counts": {
+    "chunks": 1,
+    "snaps": 0,
+    "files": 63
+   },
+   "updated": 1795468119764.4016
+  },
+  {
+   "id": "f96456c18ded",
+   "name": "youngest_world_chess_champions_top5",
+   "path": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "root": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "rootType": "media",
+   "group": "youngest_world_chess_champions_top5",
+   "groupFiles": [
+    "Youngest_World_Chess_Champions_Top5.mp4"
+   ],
+   "family": "media",
+   "title": "youngest_world_chess_champions_top5",
+   "render": {
+    "family": "media"
+   },
+   "status": "published",
+   "meta": {},
+   "sizes": {
+    "total": 52322265,
+    "output": 52322265
+   },
+   "outputs": [
+    {
+     "path": "E:\\AI Faceless Video Automation\\BT Channel Videos\\Youngest_World_Chess_Champions_Top5.mp4",
+     "rel": "Youngest_World_Chess_Champions_Top5.mp4",
+     "name": "Youngest_World_Chess_Champions_Top5.mp4",
+     "size": 52322265,
+     "mtime": 1795394771142.3499,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 52.4,
+     "bitrate": 7988300,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true,
+     "dupOf": "E:\\AI Faceless Video Automation\\yw-v1\\out\\final.mp4"
+    }
+   ],
+   "latest": "Youngest_World_Chess_Champions_Top5.mp4",
+   "finalSize": 52322265,
+   "notesOpen": 0,
+   "notesTotal": 0,
+   "versions": 0,
+   "counts": {
+    "files": 1
+   },
+   "updated": 1795394771142.3499
+  },
+  {
+   "id": "0738c72b56b2",
+   "name": "yw-v1",
+   "path": "E:\\AI Faceless Video Automation\\yw-v1",
+   "root": "E:\\AI Faceless Video Automation",
+   "rootType": "container",
+   "title": "Top 5 youngest world chess champions",
+   "family": "code",
+   "render": {
+    "family": "code",
+    "fps": null,
+    "chunkFrames": null,
+    "chunkSec": null,
+    "supportsOnly": false,
+    "script": "render.mjs",
+    "w": null,
+    "h": null
+   },
+   "status": "review",
+   "statusAuto": false,
+   "meta": {
+    "title": "Top 5 youngest world chess champions",
+    "status": "review",
+    "transcript": {
+     "file": "words.json",
+     "offset": 0
+    },
+    "render": {
+     "script": "render.mjs",
+     "workers": 4,
+     "env": {
+      "DUR": "52.9"
+     }
+    }
+   },
+   "sizes": {
+    "total": 221801730,
+    "output": 163526904,
+    "chunk": 0,
+    "oldChunk": 0,
+    "part": 0,
+    "profile": 0,
+    "snap": 0,
+    "audio": 53224848,
+    "other": 5049978
+   },
+   "outputs": [
+    {
+     "path": "E:\\AI Faceless Video Automation\\yw-v1\\out\\final.mp4",
+     "rel": "out\\final.mp4",
+     "name": "final.mp4",
+     "size": 52322265,
+     "mtime": 1795386330090.3171,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 52.4,
+     "bitrate": 7988300,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    },
+    {
+     "path": "E:\\AI Faceless Video Automation\\yw-v1\\out\\silent.mp4",
+     "rel": "out\\silent.mp4",
+     "name": "silent.mp4",
+     "size": 53647003,
+     "mtime": 1795386327640.25,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 53.5,
+     "bitrate": 8021382,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    },
+    {
+     "path": "E:\\AI Faceless Video Automation\\yw-v1\\out\\final_v1_before-retention.mp4",
+     "rel": "out\\final_v1_before-retention.mp4",
+     "name": "final_v1_before-retention.mp4",
+     "size": 57557636,
+     "mtime": 1795385659347.6042,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 57.07,
+     "bitrate": 8068827,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    }
+   ],
+   "latest": "out\\final.mp4",
+   "filmDur": 57.07,
+   "finalSize": 52322265,
+   "notesOpen": 0,
+   "notesTotal": 0,
+   "versions": 0,
+   "counts": {
+    "chunks": 0,
+    "snaps": 0,
+    "files": 58
+   },
+   "updated": 1795386366372.9104
+  },
+  {
+   "id": "b21933b1aa11",
+   "name": "sc-v1",
+   "path": "E:\\AI Faceless Video Automation\\sc-v1",
+   "root": "E:\\AI Faceless Video Automation",
+   "rootType": "container",
+   "title": "Sindarov vs Caruana, Candidates 2026",
+   "family": "code",
+   "render": {
+    "family": "code",
+    "fps": null,
+    "chunkFrames": null,
+    "chunkSec": null,
+    "supportsOnly": false,
+    "script": "render.mjs",
+    "w": null,
+    "h": null
+   },
+   "status": "review",
+   "statusAuto": false,
+   "meta": {
+    "title": "Sindarov vs Caruana, Candidates 2026",
+    "status": "review",
+    "transcript": {
+     "file": "words.json",
+     "offset": 0
+    },
+    "render": {
+     "script": "render.mjs",
+     "workers": 4,
+     "env": {
+      "DUR": "52.78"
+     }
+    }
+   },
+   "sizes": {
+    "total": 125696246,
+    "output": 121416880,
+    "chunk": 0,
+    "oldChunk": 0,
+    "part": 0,
+    "profile": 0,
+    "snap": 0,
+    "audio": 840558,
+    "other": 3438808
+   },
+   "outputs": [
+    {
+     "path": "E:\\AI Faceless Video Automation\\sc-v1\\out\\final.mp4",
+     "rel": "out\\final.mp4",
+     "name": "final.mp4",
+     "size": 53119769,
+     "mtime": 1795382157973.6199,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 53.42,
+     "bitrate": 7955236,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    },
+    {
+     "path": "E:\\AI Faceless Video Automation\\sc-v1\\out\\silent.mp4",
+     "rel": "out\\silent.mp4",
+     "name": "silent.mp4",
+     "size": 53567528,
+     "mtime": 1795382154712.253,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 53.42,
+     "bitrate": 8022293,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    },
+    {
+     "path": "E:\\AI Faceless Video Automation\\sc-v1\\out\\final_v1_before-review.mp4",
+     "rel": "out\\final_v1_before-review.mp4",
+     "name": "final_v1_before-review.mp4",
+     "size": 14729583,
+     "mtime": 1795381965457.9104,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 53.42,
+     "bitrate": 2205907,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    }
+   ],
+   "latest": "out\\final.mp4",
+   "filmDur": 53.42,
+   "finalSize": 53119769,
+   "notesOpen": 0,
+   "notesTotal": 3,
+   "versions": 0,
+   "counts": {
+    "chunks": 0,
+    "snaps": 0,
+    "files": 39
+   },
+   "updated": 1795382243177.305
+  },
+  {
+   "id": "1b8ad3d3f663",
+   "name": "sindarov_vs_caruana_candidates_2026",
+   "path": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "root": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "rootType": "media",
+   "group": "sindarov_vs_caruana_candidates_2026",
+   "groupFiles": [
+    "Sindarov_vs_Caruana_Candidates_2026.mp4"
+   ],
+   "family": "media",
+   "title": "sindarov_vs_caruana_candidates_2026",
+   "render": {
+    "family": "media"
+   },
+   "status": "published",
+   "meta": {},
+   "sizes": {
+    "total": 53119769,
+    "output": 53119769
+   },
+   "outputs": [
+    {
+     "path": "E:\\AI Faceless Video Automation\\BT Channel Videos\\Sindarov_vs_Caruana_Candidates_2026.mp4",
+     "rel": "Sindarov_vs_Caruana_Candidates_2026.mp4",
+     "name": "Sindarov_vs_Caruana_Candidates_2026.mp4",
+     "size": 53119769,
+     "mtime": 1795382157973.6199,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 53.42,
+     "bitrate": 7955236,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true,
+     "dupOf": "E:\\AI Faceless Video Automation\\sc-v1\\out\\final.mp4"
+    }
+   ],
+   "latest": "Sindarov_vs_Caruana_Candidates_2026.mp4",
+   "finalSize": 53119769,
+   "notesOpen": 0,
+   "notesTotal": 0,
+   "versions": 0,
+   "counts": {
+    "files": 1
+   },
+   "updated": 1795382157973.6199
+  },
   {
    "id": "e60cb174a1e8",
    "name": "gd-v1",
@@ -94,149 +1471,6 @@
     "files": 29
    },
    "updated": 1795381422610.8054
-  },
-  {
-   "id": "b21933b1aa11",
-   "name": "sc-v1",
-   "path": "E:\\AI Faceless Video Automation\\sc-v1",
-   "root": "E:\\AI Faceless Video Automation",
-   "rootType": "container",
-   "title": "Sindarov vs Caruana, Candidates 2026",
-   "family": "code",
-   "render": {
-    "family": "code",
-    "fps": null,
-    "chunkFrames": null,
-    "chunkSec": null,
-    "supportsOnly": false,
-    "script": "render.mjs",
-    "w": null,
-    "h": null
-   },
-   "status": "review",
-   "statusAuto": false,
-   "meta": {
-    "title": "Sindarov vs Caruana, Candidates 2026",
-    "status": "review",
-    "transcript": {
-     "file": "words.json",
-     "offset": 0
-    },
-    "render": {
-     "script": "render.mjs",
-     "workers": 4,
-     "env": {
-      "DUR": "52.78"
-     }
-    }
-   },
-   "sizes": {
-    "total": 32264432,
-    "output": 29906925,
-    "chunk": 0,
-    "oldChunk": 0,
-    "part": 0,
-    "profile": 0,
-    "snap": 0,
-    "audio": 840558,
-    "other": 1516949
-   },
-   "outputs": [
-    {
-     "path": "E:\\AI Faceless Video Automation\\sc-v1\\out\\final.mp4",
-     "rel": "out\\final.mp4",
-     "name": "final.mp4",
-     "size": 14729583,
-     "mtime": 1795381420985.9834,
-     "role": "final",
-     "coveredBy": null,
-     "ok": true,
-     "dur": 53.42,
-     "bitrate": 2205907,
-     "w": 1080,
-     "h": 1920,
-     "fps": 30,
-     "audio": true,
-     "dupOf": "E:\\AI Faceless Video Automation\\BT Channel Videos\\Sindarov_vs_Caruana_Candidates_2026.mp4"
-    },
-    {
-     "path": "E:\\AI Faceless Video Automation\\sc-v1\\out\\silent.mp4",
-     "rel": "out\\silent.mp4",
-     "name": "silent.mp4",
-     "size": 15177342,
-     "mtime": 1795378476783.6807,
-     "role": "final",
-     "coveredBy": null,
-     "ok": true,
-     "dur": 53.42,
-     "bitrate": 2272964,
-     "w": 1080,
-     "h": 1920,
-     "fps": 30,
-     "audio": true
-    }
-   ],
-   "latest": "out\\final.mp4",
-   "filmDur": 53.42,
-   "finalSize": 14729583,
-   "notesOpen": 0,
-   "notesTotal": 0,
-   "versions": 0,
-   "counts": {
-    "chunks": 0,
-    "snaps": 0,
-    "files": 32
-   },
-   "updated": 1795381420985.9834
-  },
-  {
-   "id": "1b8ad3d3f663",
-   "name": "sindarov_vs_caruana_candidates_2026",
-   "path": "E:\\AI Faceless Video Automation\\BT Channel Videos",
-   "root": "E:\\AI Faceless Video Automation\\BT Channel Videos",
-   "rootType": "media",
-   "group": "sindarov_vs_caruana_candidates_2026",
-   "groupFiles": [
-    "Sindarov_vs_Caruana_Candidates_2026.mp4"
-   ],
-   "family": "media",
-   "title": "sindarov_vs_caruana_candidates_2026",
-   "render": {
-    "family": "media"
-   },
-   "status": "published",
-   "meta": {},
-   "sizes": {
-    "total": 14729583,
-    "output": 14729583
-   },
-   "outputs": [
-    {
-     "path": "E:\\AI Faceless Video Automation\\BT Channel Videos\\Sindarov_vs_Caruana_Candidates_2026.mp4",
-     "rel": "Sindarov_vs_Caruana_Candidates_2026.mp4",
-     "name": "Sindarov_vs_Caruana_Candidates_2026.mp4",
-     "size": 14729583,
-     "mtime": 1795378490961.3198,
-     "role": "final",
-     "coveredBy": null,
-     "ok": true,
-     "dur": 53.42,
-     "bitrate": 2205907,
-     "w": 1080,
-     "h": 1920,
-     "fps": 30,
-     "audio": true
-    }
-   ],
-   "latest": "Sindarov_vs_Caruana_Candidates_2026.mp4",
-   "finalSize": 14729583,
-   "notesOpen": 0,
-   "notesTotal": 0,
-   "versions": 0,
-   "counts": {
-    "files": 1
-   },
-   "updated": 1795378490961.3198
   },
   {
    "id": "8c484ca266ee",
@@ -501,7 +1735,7 @@
     "w": null,
     "h": null
    },
-   "status": "review",
+   "status": "done",
    "statusAuto": true,
    "meta": {},
    "sizes": {
@@ -630,7 +1864,7 @@
     "w": null,
     "h": null
    },
-   "status": "review",
+   "status": "done",
    "statusAuto": true,
    "meta": {},
    "sizes": {
