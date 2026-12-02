@@ -1,14 +1,146 @@
 {
- "at": "2026-11-29T15:15:17.159Z",
+ "at": "2026-12-02T01:11:45.611Z",
  "projects": [
+  {
+   "id": "620acb90e795",
+   "name": "fs-v1",
+   "path": "E:\\AI Faceless Video Automation\\fs-v1",
+   "root": "E:\\AI Faceless Video Automation",
+   "rootType": "container",
+   "family": "code",
+   "title": "Top 5 Fastest Checkmates Ever Played",
+   "render": {
+    "family": "code",
+    "fps": null,
+    "chunkFrames": null,
+    "chunkSec": null,
+    "supportsOnly": false,
+    "script": "render.mjs",
+    "w": null,
+    "h": null
+   },
+   "status": "review",
+   "statusAuto": false,
+   "meta": {
+    "title": "Top 5 Fastest Checkmates Ever Played",
+    "status": "review",
+    "render": {
+     "workers": 4,
+     "env": {
+      "DUR": "59.66"
+     },
+     "mux": [
+      "-i",
+      "{video}",
+      "-i",
+      "audio/mix.wav",
+      "-map",
+      "0:v",
+      "-map",
+      "1:a",
+      "-af",
+      "apad",
+      "-c:v",
+      "copy",
+      "-c:a",
+      "aac",
+      "-b:a",
+      "256k",
+      "-ar",
+      "48000",
+      "-shortest",
+      "{out}"
+     ],
+     "script": "render.mjs"
+    },
+    "updated": "2026-12-02T01:19:07.780Z",
+    "transcript": {
+     "file": "words.json",
+     "offset": 0
+    }
+   },
+   "sizes": {
+    "total": 396562079,
+    "output": 185237660,
+    "chunk": 62080988,
+    "oldChunk": 62050542,
+    "part": 0,
+    "profile": 0,
+    "snap": 15076890,
+    "audio": 70245933,
+    "other": 1870066
+   },
+   "outputs": [
+    {
+     "path": "E:\\AI Faceless Video Automation\\fs-v1\\fs_v2.mp4",
+     "rel": "fs_v2.mp4",
+     "name": "fs_v2.mp4",
+     "size": 61593283,
+     "mtime": 1796174326209.4946,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 59.67,
+     "bitrate": 8258317,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    },
+    {
+     "path": "E:\\AI Faceless Video Automation\\fs-v1\\render\\video.mp4",
+     "rel": "render\\video.mp4",
+     "name": "video.mp4",
+     "size": 62081283,
+     "mtime": 1796174324562.471,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 59.71,
+     "bitrate": 8317428,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    },
+    {
+     "path": "E:\\AI Faceless Video Automation\\fs-v1\\fs_v1.mp4",
+     "rel": "fs_v1.mp4",
+     "name": "fs_v1.mp4",
+     "size": 61563094,
+     "mtime": 1796174092001.262,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 59.67,
+     "bitrate": 8254269,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    }
+   ],
+   "latest": "fs_v2.mp4",
+   "filmDur": 59.71,
+   "finalSize": 61593283,
+   "notesOpen": 0,
+   "notesTotal": 1,
+   "versions": 2,
+   "counts": {
+    "chunks": 1,
+    "snaps": 25,
+    "files": 73
+   },
+   "updated": 1796174347780.131
+  },
   {
    "id": "7527f07309ea",
    "name": "cr-v1",
    "path": "E:\\AI Faceless Video Automation\\cr-v1",
    "root": "E:\\AI Faceless Video Automation",
    "rootType": "container",
-   "family": "code",
    "title": "Top 5 Chess Rules Most Players Don't Know",
+   "family": "code",
    "render": {
     "family": "code",
     "fps": null,
@@ -168,37 +300,37 @@
    "status": "published",
    "meta": {},
    "sizes": {
-    "total": 61937755,
-    "output": 61937755
+    "total": 61684702,
+    "output": 61684702
    },
    "outputs": [
     {
      "path": "E:\\AI Faceless Video Automation\\BT Channel Videos\\Top_5_Chess_Rules_Most_Players_Dont_Know.mp4",
      "rel": "Top_5_Chess_Rules_Most_Players_Dont_Know.mp4",
      "name": "Top_5_Chess_Rules_Most_Players_Dont_Know.mp4",
-     "size": 61937755,
-     "mtime": 1795964560586.4521,
+     "size": 61684702,
+     "mtime": 1795965468446.4822,
      "role": "final",
      "coveredBy": null,
      "ok": true,
-     "dur": 59.4,
-     "bitrate": 8341785,
+     "dur": 58.93,
+     "bitrate": 8373489,
      "w": 1080,
      "h": 1920,
      "fps": 30,
      "audio": true,
-     "dupOf": "E:\\AI Faceless Video Automation\\cr-v1\\cr_v2.mp4"
+     "dupOf": "E:\\AI Faceless Video Automation\\cr-v1\\cr_v3.mp4"
     }
    ],
    "latest": "Top_5_Chess_Rules_Most_Players_Dont_Know.mp4",
-   "finalSize": 61937755,
+   "finalSize": 61684702,
    "notesOpen": 0,
    "notesTotal": 0,
    "versions": 0,
    "counts": {
     "files": 1
    },
-   "updated": 1795964560586.4521
+   "updated": 1795965468446.4822
   },
   {
    "id": "72ab934edef8",

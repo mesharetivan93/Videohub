@@ -636,11 +636,11 @@
   }
  },
  "e:\\ai faceless video automation\\bt channel videos\\top_5_chess_rules_most_players_dont_know.mp4": {
-  "sig": "61937755:1795964560586",
+  "sig": "61684702:1795965468446",
   "info": {
    "ok": true,
-   "dur": 59.4,
-   "bitrate": 8341785,
+   "dur": 58.93,
+   "bitrate": 8373489,
    "w": 1080,
    "h": 1920,
    "fps": 30,
@@ -653,6 +653,42 @@
    "ok": true,
    "dur": 58.93,
    "bitrate": 8373489,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\fs-v1\\fs_v1.mp4": {
+  "sig": "61563094:1796174092001",
+  "info": {
+   "ok": true,
+   "dur": 59.67,
+   "bitrate": 8254269,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\fs-v1\\render\\video.mp4": {
+  "sig": "62081283:1796174324562",
+  "info": {
+   "ok": true,
+   "dur": 59.71,
+   "bitrate": 8317428,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30,
+   "audio": true
+  }
+ },
+ "e:\\ai faceless video automation\\fs-v1\\fs_v2.mp4": {
+  "sig": "61593283:1796174326209",
+  "info": {
+   "ok": true,
+   "dur": 59.67,
+   "bitrate": 8258317,
    "w": 1080,
    "h": 1920,
    "fps": 30,

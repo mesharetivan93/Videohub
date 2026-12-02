@@ -515,5 +515,87 @@
   "version": 3,
   "finishedAt": "2026-11-29T15:17:23.456Z",
   "durationSec": 117
+ },
+ {
+  "id": "jmx5fl46l-b5b6800b",
+  "project": "620acb90e795",
+  "projectName": "Top 5 Fastest Checkmates Ever Played",
+  "path": "E:\\AI Faceless Video Automation\\fs-v1",
+  "mode": "full",
+  "state": "done",
+  "createdAt": "2026-12-02T01:12:17.518Z",
+  "session": {
+   "title": "Claude"
+  },
+  "notes": [],
+  "env": {
+   "DUR": "59.66"
+  },
+  "workers": 4,
+  "progress": 1,
+  "dur": 59.66,
+  "ramNote": "Programs using RAM: VS Code 2.1 GB. Closing them during rendering can speed up the render and keep your computer responsive (the user decides what to close).",
+  "waiting": null,
+  "startedAt": "2026-12-02T01:12:18.438Z",
+  "log": "E:\\AI Faceless Video Automation\\fs-v1\\render\\videohub-jmx5fl46l-b5b6800b.log",
+  "progressAt": 1796174092200,
+  "phase": "done",
+  "phaseStartedAt": 1796174092200,
+  "phaseSeconds": {
+   "prepare": 0.005,
+   "render": 151.13,
+   "validate": 0.003,
+   "concat": 0.75,
+   "audio": 1.677,
+   "register": 0.188
+  },
+  "pid": 21960,
+  "linkedTo": "E:\\VideoHub\\outputs\\2026-12-02\\2026-12-02 Top 5 Fastest Checkmates Ever Played v1.mp4",
+  "output": "fs_v1.mp4",
+  "outputPath": "E:\\AI Faceless Video Automation\\fs-v1\\fs_v1.mp4",
+  "version": 1,
+  "finishedAt": "2026-12-02T01:14:52.202Z",
+  "durationSec": 154
+ },
+ {
+  "id": "jmx5fptxg-6170d761",
+  "project": "620acb90e795",
+  "projectName": "Top 5 Fastest Checkmates Ever Played",
+  "path": "E:\\AI Faceless Video Automation\\fs-v1",
+  "mode": "full",
+  "state": "done",
+  "createdAt": "2026-12-02T01:15:57.508Z",
+  "session": {
+   "title": "Claude"
+  },
+  "notes": [],
+  "env": {
+   "DUR": "59.66"
+  },
+  "workers": 4,
+  "progress": 1,
+  "dur": 59.66,
+  "ramNote": "Programs using RAM: VS Code 2.1 GB (free RAM 3.4 GB). Closing them during rendering can speed up the render and keep your computer responsive (the user decides what to close).",
+  "waiting": null,
+  "startedAt": "2026-12-02T01:15:58.089Z",
+  "log": "E:\\AI Faceless Video Automation\\fs-v1\\render\\videohub-jmx5fptxg-6170d761.log",
+  "progressAt": 1796174326373,
+  "phase": "done",
+  "phaseStartedAt": 1796174326373,
+  "phaseSeconds": {
+   "prepare": 0.006,
+   "render": 165.659,
+   "validate": 0.004,
+   "concat": 0.807,
+   "audio": 1.646,
+   "register": 0.155
+  },
+  "pid": 13852,
+  "linkedTo": "E:\\VideoHub\\outputs\\2026-12-02\\2026-12-02 Top 5 Fastest Checkmates Ever Played v2.mp4",
+  "output": "fs_v2.mp4",
+  "outputPath": "E:\\AI Faceless Video Automation\\fs-v1\\fs_v2.mp4",
+  "version": 2,
+  "finishedAt": "2026-12-02T01:18:46.377Z",
+  "durationSec": 168
  }
 ]
