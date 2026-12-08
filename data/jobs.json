@@ -597,5 +597,255 @@
   "version": 2,
   "finishedAt": "2026-12-02T01:18:46.377Z",
   "durationSec": 168
+ },
+ {
+  "id": "jmx6x5b58-b67579a4",
+  "project": "07ceb8b5fb10",
+  "projectName": "Top 5 Queen Sacrifices That Won the Game",
+  "path": "E:\\AI Faceless Video Automation\\qs-v1",
+  "mode": "full",
+  "state": "done",
+  "createdAt": "2026-12-03T02:11:39.310Z",
+  "session": {
+   "title": "Claude"
+  },
+  "notes": [],
+  "env": {
+   "DUR": "59.5"
+  },
+  "workers": 4,
+  "progress": 1,
+  "dur": 59.5,
+  "ramNote": "Programs using RAM: VS Code 2.0 GB, Brave 1.6 GB. Closing them during rendering can speed up the render and keep your computer responsive (the user decides what to close).",
+  "waiting": null,
+  "startedAt": "2026-12-03T02:11:40.156Z",
+  "log": "E:\\AI Faceless Video Automation\\qs-v1\\render\\videohub-jmx6x5b58-b67579a4.log",
+  "progressAt": 1796264073541,
+  "phase": "done",
+  "phaseStartedAt": 1796264073541,
+  "phaseSeconds": {
+   "prepare": 0.005,
+   "render": 168.604,
+   "validate": 0.004,
+   "concat": 0.916,
+   "audio": 3.692,
+   "register": 0.153
+  },
+  "pid": 16552,
+  "linkedTo": "E:\\VideoHub\\outputs\\2026-12-03\\2026-12-03 Top 5 Queen Sacrifices That Won the Game v1.mp4",
+  "output": "qs_v1.mp4",
+  "outputPath": "E:\\AI Faceless Video Automation\\qs-v1\\qs_v1.mp4",
+  "version": 1,
+  "finishedAt": "2026-12-03T02:14:33.544Z",
+  "durationSec": 173
+ },
+ {
+  "id": "jmxbs1w3j-c5f8e3b6",
+  "project": "ed94bea59424",
+  "projectName": "Top 5 Queen Sacrifices (Paper cut-out)",
+  "path": "E:\\AI Faceless Video Automation\\qs-v2",
+  "mode": "full",
+  "state": "done",
+  "createdAt": "2026-12-06T11:47:52.642Z",
+  "session": {
+   "title": "Claude"
+  },
+  "notes": [],
+  "env": {
+   "DUR": "59.5"
+  },
+  "workers": 2,
+  "progress": 1,
+  "dur": 59.5,
+  "ramNote": "Programs using RAM: VS Code 1.9 GB. Closing them during rendering can speed up the render and keep your computer responsive (the user decides what to close).",
+  "waiting": null,
+  "startedAt": "2026-12-06T11:47:53.354Z",
+  "log": "E:\\AI Faceless Video Automation\\qs-v2\\render\\videohub-jmxbs1w3j-c5f8e3b6.log",
+  "progressAt": 1796557942597,
+  "phase": "done",
+  "phaseStartedAt": 1796557942597,
+  "phaseSeconds": {
+   "prepare": 0.005,
+   "render": 266.067,
+   "validate": 0.008,
+   "concat": 0.922,
+   "audio": 2.023,
+   "register": 0.208
+  },
+  "pid": 16332,
+  "linkedTo": "E:\\VideoHub\\outputs\\2026-12-06\\2026-12-06 Top 5 Queen Sacrifices (Paper cut-out) v1.mp4",
+  "output": "qs_v1.mp4",
+  "outputPath": "E:\\AI Faceless Video Automation\\qs-v2\\qs_v1.mp4",
+  "version": 1,
+  "finishedAt": "2026-12-06T11:52:22.601Z",
+  "durationSec": 269
+ },
+ {
+  "id": "jmxc5vibr-c5c4b1d8",
+  "project": "70e1787a6bb8",
+  "projectName": "Myth or Fact #1 - Capablanca never lost (Ink sketch)",
+  "path": "E:\\AI Faceless Video Automation\\mf-v1",
+  "mode": "full",
+  "state": "done",
+  "createdAt": "2026-12-06T18:14:49.481Z",
+  "session": {
+   "title": "Claude"
+  },
+  "notes": [],
+  "env": {
+   "DUR": "49.27",
+   "FPS": "30"
+  },
+  "workers": 4,
+  "progress": 1,
+  "dur": 49.27,
+  "ramNote": "Programs using RAM: VS Code 1.7 GB. Closing them during rendering can speed up the render and keep your computer responsive (the user decides what to close).",
+  "waiting": null,
+  "startedAt": "2026-12-06T18:14:49.981Z",
+  "log": "E:\\AI Faceless Video Automation\\mf-v1\\render\\videohub-jmxc5vibr-c5c4b1d8.log",
+  "progressAt": 1796581029692,
+  "phase": "done",
+  "phaseStartedAt": 1796581029692,
+  "phaseSeconds": {
+   "prepare": 0.005,
+   "render": 137.745,
+   "validate": 0.004,
+   "concat": 0.508,
+   "audio": 1.29,
+   "register": 0.149
+  },
+  "pid": 15320,
+  "linkedTo": "E:\\VideoHub\\outputs\\2026-12-07\\2026-12-07 Myth or Fact #1 - Capablanca never lost (Ink sketch) v2.mp4",
+  "output": "mf_v2.mp4",
+  "outputPath": "E:\\AI Faceless Video Automation\\mf-v1\\mf_v2.mp4",
+  "version": 2,
+  "finishedAt": "2026-12-06T18:17:09.695Z",
+  "durationSec": 140
+ },
+ {
+  "id": "jmxc5zhqi-748593dc",
+  "project": "70e1787a6bb8",
+  "projectName": "Myth or Fact #1 - Capablanca never lost (Ink sketch)",
+  "path": "E:\\AI Faceless Video Automation\\mf-v1",
+  "mode": "full",
+  "state": "done",
+  "createdAt": "2026-12-06T18:17:55.338Z",
+  "session": {
+   "title": "Claude"
+  },
+  "notes": [],
+  "env": {
+   "DUR": "49.27",
+   "FPS": "30"
+  },
+  "workers": 4,
+  "progress": 1,
+  "dur": 49.27,
+  "ramNote": "Programs using RAM: VS Code 1.7 GB (free RAM 8.2 GB). Closing them during rendering can speed up the render and keep your computer responsive (the user decides what to close).",
+  "waiting": null,
+  "startedAt": "2026-12-06T18:17:55.847Z",
+  "log": "E:\\AI Faceless Video Automation\\mf-v1\\render\\videohub-jmxc5zhqi-748593dc.log",
+  "progressAt": 1796581228842,
+  "phase": "done",
+  "phaseStartedAt": 1796581228842,
+  "phaseSeconds": {
+   "prepare": 0.005,
+   "render": 151.087,
+   "validate": 0.004,
+   "concat": 0.496,
+   "audio": 1.267,
+   "register": 0.13
+  },
+  "pid": 12920,
+  "linkedTo": "E:\\VideoHub\\outputs\\2026-12-07\\2026-12-07 Myth or Fact #1 - Capablanca never lost (Ink sketch) v3.mp4",
+  "output": "mf_v3.mp4",
+  "outputPath": "E:\\AI Faceless Video Automation\\mf-v1\\mf_v3.mp4",
+  "version": 3,
+  "finishedAt": "2026-12-06T18:20:28.845Z",
+  "durationSec": 153
+ },
+ {
+  "id": "jmxcjjgx9-cedf42e2",
+  "project": "affd81514219",
+  "projectName": "Myth or Fact #1 - Capablanca never lost (Ink sketch v2, 59 s)",
+  "path": "E:\\AI Faceless Video Automation\\mf-v2",
+  "mode": "full",
+  "state": "done",
+  "createdAt": "2026-12-07T00:37:22.416Z",
+  "session": {
+   "title": "Claude"
+  },
+  "notes": [],
+  "env": {
+   "DUR": "59.5",
+   "FPS": "30"
+  },
+  "workers": 4,
+  "progress": 1,
+  "dur": 59.5,
+  "ramNote": "Programs using RAM: RobloxPlayerBeta 2.3 GB, VS Code 2.1 GB. Closing them during rendering can speed up the render and keep your computer responsive (the user decides what to close).",
+  "waiting": null,
+  "startedAt": "2026-12-07T00:37:25.807Z",
+  "log": "E:\\AI Faceless Video Automation\\mf-v2\\render\\videohub-jmxcjjgx9-cedf42e2.log",
+  "progressAt": 1796604912988,
+  "phase": "done",
+  "phaseStartedAt": 1796604912988,
+  "phaseSeconds": {
+   "prepare": 0.023,
+   "render": 1063.777,
+   "validate": 0.004,
+   "concat": 0.674,
+   "audio": 2.233,
+   "register": 0.454
+  },
+  "pid": 15740,
+  "linkedTo": "E:\\VideoHub\\outputs\\2026-12-07\\2026-12-07 Myth or Fact #1 - Capablanca never lost (Ink sketch v2, 59 s) v4.mp4",
+  "output": "mf_v4.mp4",
+  "outputPath": "E:\\AI Faceless Video Automation\\mf-v2\\mf_v4.mp4",
+  "version": 4,
+  "finishedAt": "2026-12-07T00:55:12.991Z",
+  "durationSec": 1067
+ },
+ {
+  "id": "jmxck8c7r-1f891c0f",
+  "project": "affd81514219",
+  "projectName": "Myth or Fact #1 - Capablanca never lost (Ink sketch v2, 59 s)",
+  "path": "E:\\AI Faceless Video Automation\\mf-v2",
+  "mode": "full",
+  "state": "done",
+  "createdAt": "2026-12-07T00:56:42.711Z",
+  "session": {
+   "title": "Claude"
+  },
+  "notes": [],
+  "env": {
+   "DUR": "59.5",
+   "FPS": "30"
+  },
+  "workers": 4,
+  "progress": 1,
+  "dur": 59.5,
+  "ramNote": "Programs using RAM: RobloxPlayerBeta 2.2 GB, VS Code 2.0 GB, Brave 1.6 GB (free RAM 5.0 GB). Closing them during rendering can speed up the render and keep your computer responsive (the user decides what to close).",
+  "waiting": null,
+  "startedAt": "2026-12-07T00:56:43.446Z",
+  "log": "E:\\AI Faceless Video Automation\\mf-v2\\render\\videohub-jmxck8c7r-1f891c0f.log",
+  "progressAt": 1796605509598,
+  "phase": "done",
+  "phaseStartedAt": 1796605509598,
+  "phaseSeconds": {
+   "prepare": 0.008,
+   "render": 503.196,
+   "validate": 0.004,
+   "concat": 0.646,
+   "audio": 1.832,
+   "register": 0.455
+  },
+  "pid": 9996,
+  "linkedTo": "E:\\VideoHub\\outputs\\2026-12-07\\2026-12-07 Myth or Fact #1 - Capablanca never lost (Ink sketch v2, 59 s) v5.mp4",
+  "output": "mf_v5.mp4",
+  "outputPath": "E:\\AI Faceless Video Automation\\mf-v2\\mf_v5.mp4",
+  "version": 5,
+  "finishedAt": "2026-12-07T01:05:09.602Z",
+  "durationSec": 506
  }
 ]

@@ -1,14 +1,638 @@
 {
- "at": "2026-12-02T01:11:45.611Z",
+ "at": "2026-12-07T00:37:17.456Z",
  "projects": [
+  {
+   "id": "2125cfcb30f2",
+   "name": "capablanca_never_lost_or_did_it_happen",
+   "path": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "root": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "rootType": "media",
+   "group": "capablanca_never_lost_or_did_it_happen",
+   "groupFiles": [
+    "Capablanca_Never_Lost_Or_Did_It_Happen.mp4",
+    "Capablanca_Never_Lost_Or_Did_It_Happen_v2.mp4"
+   ],
+   "family": "media",
+   "title": "capablanca_never_lost_or_did_it_happen",
+   "render": {
+    "family": "media"
+   },
+   "status": "published",
+   "meta": {},
+   "sizes": {
+    "total": 148799186,
+    "output": 148799186
+   },
+   "outputs": [
+    {
+     "path": "E:\\AI Faceless Video Automation\\BT Channel Videos\\Capablanca_Never_Lost_Or_Did_It_Happen_v2.mp4",
+     "rel": "Capablanca_Never_Lost_Or_Did_It_Happen_v2.mp4",
+     "name": "Capablanca_Never_Lost_Or_Did_It_Happen_v2.mp4",
+     "size": 103331792,
+     "mtime": 1796603792201.0962,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 59.56,
+     "bitrate": 13878732,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true,
+     "dupOf": "E:\\AI Faceless Video Automation\\mf-v2\\out\\preview.mp4"
+    },
+    {
+     "path": "E:\\AI Faceless Video Automation\\BT Channel Videos\\Capablanca_Never_Lost_Or_Did_It_Happen.mp4",
+     "rel": "Capablanca_Never_Lost_Or_Did_It_Happen.mp4",
+     "name": "Capablanca_Never_Lost_Or_Did_It_Happen.mp4",
+     "size": 45467394,
+     "mtime": 1796581243657.705,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 49.3,
+     "bitrate": 7378076,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true,
+     "dupOf": "E:\\AI Faceless Video Automation\\mf-v1\\mf_v3.mp4"
+    }
+   ],
+   "latest": "Capablanca_Never_Lost_Or_Did_It_Happen_v2.mp4",
+   "finalSize": 103331792,
+   "notesOpen": 0,
+   "notesTotal": 0,
+   "versions": 0,
+   "counts": {
+    "files": 2
+   },
+   "updated": 1796603792201.0962
+  },
+  {
+   "id": "affd81514219",
+   "name": "mf-v2",
+   "path": "E:\\AI Faceless Video Automation\\mf-v2",
+   "root": "E:\\AI Faceless Video Automation",
+   "rootType": "container",
+   "family": "code",
+   "title": "Myth or Fact #1 - Capablanca never lost (Ink sketch v2, 59 s)",
+   "render": {
+    "family": "code",
+    "fps": null,
+    "chunkFrames": null,
+    "chunkSec": null,
+    "supportsOnly": false,
+    "script": "render.mjs",
+    "w": null,
+    "h": null
+   },
+   "status": "in-progress",
+   "statusAuto": false,
+   "meta": {
+    "title": "Myth or Fact #1 - Capablanca never lost (Ink sketch v2, 59 s)",
+    "status": "in-progress",
+    "render": {
+     "script": "render.mjs",
+     "workers": 4,
+     "env": {
+      "DUR": "59.5",
+      "FPS": "30"
+     },
+     "mux": [
+      "-y",
+      "-i",
+      "{video}",
+      "-i",
+      "audio/mix.wav",
+      "-map",
+      "0:v",
+      "-map",
+      "1:a",
+      "-af",
+      "apad",
+      "-c:v",
+      "copy",
+      "-c:a",
+      "aac",
+      "-b:a",
+      "256k",
+      "-ar",
+      "48000",
+      "-shortest",
+      "{out}"
+     ]
+    },
+    "updated": "2026-12-06T23:59:19.003Z"
+   },
+   "sizes": {
+    "total": 1069312512,
+    "output": 279761772,
+    "chunk": 59137644,
+    "oldChunk": 59136055,
+    "part": 0,
+    "profile": 0,
+    "snap": 594869563,
+    "audio": 75853063,
+    "other": 554415
+   },
+   "outputs": [
+    {
+     "path": "E:\\AI Faceless Video Automation\\mf-v2\\mf_v5.mp4",
+     "rel": "mf_v5.mp4",
+     "name": "mf_v5.mp4",
+     "size": 58647855,
+     "mtime": 1796605509135.3665,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 59.5,
+     "bitrate": 7885425,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    },
+    {
+     "path": "E:\\AI Faceless Video Automation\\mf-v2\\render\\video.mp4",
+     "rel": "render\\video.mp4",
+     "name": "video.mp4",
+     "size": 59138025,
+     "mtime": 1796605507300.7412,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 59.56,
+     "bitrate": 7942965,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    },
+    {
+     "path": "E:\\AI Faceless Video Automation\\mf-v2\\mf_v4.mp4",
+     "rel": "mf_v4.mp4",
+     "name": "mf_v4.mp4",
+     "size": 58646266,
+     "mtime": 1796604912520.1382,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 59.5,
+     "bitrate": 7885212,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    },
+    {
+     "path": "E:\\AI Faceless Video Automation\\mf-v2\\out\\preview.mp4",
+     "rel": "out\\preview.mp4",
+     "name": "preview.mp4",
+     "size": 103329626,
+     "mtime": 1796604289088.3586,
+     "role": "preview",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 59.56,
+     "bitrate": 13878441,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    }
+   ],
+   "latest": "mf_v5.mp4",
+   "filmDur": 59.56,
+   "finalSize": 58647855,
+   "notesOpen": 0,
+   "notesTotal": 0,
+   "versions": 5,
+   "counts": {
+    "chunks": 1,
+    "snaps": 1610,
+    "files": 1684
+   },
+   "updated": 1796605509148.5222
+  },
+  {
+   "id": "70e1787a6bb8",
+   "name": "mf-v1",
+   "path": "E:\\AI Faceless Video Automation\\mf-v1",
+   "root": "E:\\AI Faceless Video Automation",
+   "rootType": "container",
+   "title": "Myth or Fact #1 - Capablanca never lost (Ink sketch)",
+   "family": "code",
+   "render": {
+    "family": "code",
+    "fps": null,
+    "chunkFrames": null,
+    "chunkSec": null,
+    "supportsOnly": false,
+    "script": "render.mjs",
+    "w": null,
+    "h": null
+   },
+   "status": "in-progress",
+   "statusAuto": false,
+   "meta": {
+    "title": "Myth or Fact #1 - Capablanca never lost (Ink sketch)",
+    "status": "in-progress",
+    "render": {
+     "script": "render.mjs",
+     "workers": 4,
+     "env": {
+      "DUR": "49.27",
+      "FPS": "30"
+     },
+     "mux": [
+      "-y",
+      "-i",
+      "{video}",
+      "-i",
+      "audio/mix.wav",
+      "-map",
+      "0:v",
+      "-map",
+      "1:a",
+      "-af",
+      "apad",
+      "-c:v",
+      "copy",
+      "-c:a",
+      "aac",
+      "-b:a",
+      "256k",
+      "-ar",
+      "48000",
+      "-shortest",
+      "{out}"
+     ]
+    },
+    "updated": "2026-12-06T18:14:49.175Z"
+   },
+   "sizes": {
+    "total": 808386879,
+    "output": 136768353,
+    "chunk": 45848198,
+    "oldChunk": 45833313,
+    "part": 0,
+    "profile": 0,
+    "snap": 509639699,
+    "audio": 69544635,
+    "other": 752681
+   },
+   "outputs": [
+    {
+     "path": "E:\\AI Faceless Video Automation\\mf-v1\\mf_v3.mp4",
+     "rel": "mf_v3.mp4",
+     "name": "mf_v3.mp4",
+     "size": 45467394,
+     "mtime": 1796581228699.0447,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 49.3,
+     "bitrate": 7378076,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    },
+    {
+     "path": "E:\\AI Faceless Video Automation\\mf-v1\\render\\video.mp4",
+     "rel": "render\\video.mp4",
+     "name": "video.mp4",
+     "size": 45848450,
+     "mtime": 1796581227429.819,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 49.34,
+     "bitrate": 7433276,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    },
+    {
+     "path": "E:\\AI Faceless Video Automation\\mf-v1\\mf_v2.mp4",
+     "rel": "mf_v2.mp4",
+     "name": "mf_v2.mp4",
+     "size": 45452509,
+     "mtime": 1796581029526.899,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 49.3,
+     "bitrate": 7375660,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    }
+   ],
+   "latest": "mf_v3.mp4",
+   "filmDur": 49.34,
+   "finalSize": 45467394,
+   "notesOpen": 0,
+   "notesTotal": 0,
+   "versions": 3,
+   "counts": {
+    "chunks": 1,
+    "snaps": 1629,
+    "files": 1693
+   },
+   "updated": 1796602039632.046
+  },
+  {
+   "id": "79703935f86f",
+   "name": "top_5_queen_sacrifices_that_won_the_game_paper",
+   "path": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "root": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "rootType": "media",
+   "group": "top_5_queen_sacrifices_that_won_the_game_paper",
+   "groupFiles": [
+    "Top_5_Queen_Sacrifices_That_Won_The_Game_Paper.mp4"
+   ],
+   "family": "media",
+   "title": "top_5_queen_sacrifices_that_won_the_game_paper",
+   "render": {
+    "family": "media"
+   },
+   "status": "published",
+   "meta": {},
+   "sizes": {
+    "total": 59860054,
+    "output": 59860054
+   },
+   "outputs": [
+    {
+     "path": "E:\\AI Faceless Video Automation\\BT Channel Videos\\Top_5_Queen_Sacrifices_That_Won_The_Game_Paper.mp4",
+     "rel": "Top_5_Queen_Sacrifices_That_Won_The_Game_Paper.mp4",
+     "name": "Top_5_Queen_Sacrifices_That_Won_The_Game_Paper.mp4",
+     "size": 59860054,
+     "mtime": 1796557964395.9348,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 59.5,
+     "bitrate": 8048410,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true,
+     "dupOf": "E:\\AI Faceless Video Automation\\qs-v2\\qs_v1.mp4"
+    }
+   ],
+   "latest": "Top_5_Queen_Sacrifices_That_Won_The_Game_Paper.mp4",
+   "finalSize": 59860054,
+   "notesOpen": 0,
+   "notesTotal": 0,
+   "versions": 0,
+   "counts": {
+    "files": 1
+   },
+   "updated": 1796557964395.9348
+  },
+  {
+   "id": "ed94bea59424",
+   "name": "qs-v2",
+   "path": "E:\\AI Faceless Video Automation\\qs-v2",
+   "root": "E:\\AI Faceless Video Automation",
+   "rootType": "container",
+   "title": "Top 5 Queen Sacrifices (Paper cut-out)",
+   "family": "code",
+   "render": {
+    "family": "code",
+    "fps": null,
+    "chunkFrames": null,
+    "chunkSec": null,
+    "supportsOnly": false,
+    "script": "render.mjs",
+    "w": null,
+    "h": null
+   },
+   "status": "in-progress",
+   "statusAuto": false,
+   "meta": {
+    "title": "Top 5 Queen Sacrifices (Paper cut-out)",
+    "status": "in-progress",
+    "render": {
+     "script": "render.mjs",
+     "workers": 2,
+     "env": {
+      "DUR": "59.5"
+     },
+     "mux": [
+      "-y",
+      "-i",
+      "{video}",
+      "-i",
+      "audio/mix.wav",
+      "-map",
+      "0:v",
+      "-map",
+      "1:a",
+      "-af",
+      "apad",
+      "-c:v",
+      "copy",
+      "-c:a",
+      "aac",
+      "-b:a",
+      "256k",
+      "-ar",
+      "48000",
+      "-shortest",
+      "{out}"
+     ]
+    },
+    "updated": "2026-12-06T11:47:37.102Z"
+   },
+   "sizes": {
+    "total": 310362841,
+    "output": 120179514,
+    "chunk": 60319165,
+    "oldChunk": 0,
+    "part": 0,
+    "profile": 0,
+    "snap": 2090550,
+    "audio": 127386418,
+    "other": 387194
+   },
+   "outputs": [
+    {
+     "path": "E:\\AI Faceless Video Automation\\qs-v2\\qs_v1.mp4",
+     "rel": "qs_v1.mp4",
+     "name": "qs_v1.mp4",
+     "size": 59860054,
+     "mtime": 1796557942379.4678,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 59.5,
+     "bitrate": 8048410,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    },
+    {
+     "path": "E:\\AI Faceless Video Automation\\qs-v2\\render\\video.mp4",
+     "rel": "render\\video.mp4",
+     "name": "video.mp4",
+     "size": 60319460,
+     "mtime": 1796557940356.754,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 59.56,
+     "bitrate": 8101646,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    }
+   ],
+   "latest": "qs_v1.mp4",
+   "filmDur": 59.56,
+   "finalSize": 59860054,
+   "notesOpen": 0,
+   "notesTotal": 0,
+   "versions": 1,
+   "counts": {
+    "chunks": 1,
+    "snaps": 8,
+    "files": 67
+   },
+   "updated": 1796557942394.4722
+  },
+  {
+   "id": "07ceb8b5fb10",
+   "name": "qs-v1",
+   "path": "E:\\AI Faceless Video Automation\\qs-v1",
+   "root": "E:\\AI Faceless Video Automation",
+   "rootType": "container",
+   "title": "Top 5 Queen Sacrifices That Won the Game",
+   "family": "code",
+   "render": {
+    "family": "code",
+    "fps": null,
+    "chunkFrames": null,
+    "chunkSec": null,
+    "supportsOnly": false,
+    "script": "render.mjs",
+    "w": null,
+    "h": null
+   },
+   "status": "review",
+   "statusAuto": false,
+   "meta": {
+    "title": "Top 5 Queen Sacrifices That Won the Game",
+    "status": "review",
+    "transcript": {
+     "file": "words.json",
+     "offset": 0
+    },
+    "render": {
+     "script": "render.mjs",
+     "workers": 4,
+     "env": {
+      "DUR": "59.5"
+     },
+     "mux": [
+      "-y",
+      "-i",
+      "{video}",
+      "-i",
+      "audio/mix.wav",
+      "-map",
+      "0:v",
+      "-map",
+      "1:a",
+      "-af",
+      "apad",
+      "-c:v",
+      "copy",
+      "-c:a",
+      "aac",
+      "-b:a",
+      "256k",
+      "-ar",
+      "48000",
+      "-shortest",
+      "{out}"
+     ]
+    },
+    "updated": "2026-12-03T02:15:04.922Z"
+   },
+   "sizes": {
+    "total": 317973641,
+    "output": 119705644,
+    "chunk": 60082230,
+    "oldChunk": 0,
+    "part": 0,
+    "profile": 0,
+    "snap": 10437208,
+    "audio": 127386418,
+    "other": 362141
+   },
+   "outputs": [
+    {
+     "path": "E:\\AI Faceless Video Automation\\qs-v1\\qs_v1.mp4",
+     "rel": "qs_v1.mp4",
+     "name": "qs_v1.mp4",
+     "size": 59623119,
+     "mtime": 1796264073380.9895,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 59.5,
+     "bitrate": 8016553,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    },
+    {
+     "path": "E:\\AI Faceless Video Automation\\qs-v1\\render\\video.mp4",
+     "rel": "render\\video.mp4",
+     "name": "video.mp4",
+     "size": 60082525,
+     "mtime": 1796264069613.3464,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 59.56,
+     "bitrate": 8069823,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true
+    }
+   ],
+   "latest": "qs_v1.mp4",
+   "filmDur": 59.56,
+   "finalSize": 59623119,
+   "notesOpen": 0,
+   "notesTotal": 0,
+   "versions": 1,
+   "counts": {
+    "chunks": 1,
+    "snaps": 42,
+    "files": 101
+   },
+   "updated": 1796264104922.5706
+  },
   {
    "id": "620acb90e795",
    "name": "fs-v1",
    "path": "E:\\AI Faceless Video Automation\\fs-v1",
    "root": "E:\\AI Faceless Video Automation",
    "rootType": "container",
-   "family": "code",
    "title": "Top 5 Fastest Checkmates Ever Played",
+   "family": "code",
    "render": {
     "family": "code",
     "fps": null,
@@ -132,6 +756,56 @@
     "files": 73
    },
    "updated": 1796174347780.131
+  },
+  {
+   "id": "47ef1ed7e180",
+   "name": "top_5_fastest_checkmates_ever_played",
+   "path": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "root": "E:\\AI Faceless Video Automation\\BT Channel Videos",
+   "rootType": "media",
+   "group": "top_5_fastest_checkmates_ever_played",
+   "groupFiles": [
+    "Top_5_Fastest_Checkmates_Ever_Played.mp4"
+   ],
+   "family": "media",
+   "title": "top_5_fastest_checkmates_ever_played",
+   "render": {
+    "family": "media"
+   },
+   "status": "published",
+   "meta": {},
+   "sizes": {
+    "total": 61593283,
+    "output": 61593283
+   },
+   "outputs": [
+    {
+     "path": "E:\\AI Faceless Video Automation\\BT Channel Videos\\Top_5_Fastest_Checkmates_Ever_Played.mp4",
+     "rel": "Top_5_Fastest_Checkmates_Ever_Played.mp4",
+     "name": "Top_5_Fastest_Checkmates_Ever_Played.mp4",
+     "size": 61593283,
+     "mtime": 1796174342829.3076,
+     "role": "final",
+     "coveredBy": null,
+     "ok": true,
+     "dur": 59.67,
+     "bitrate": 8258317,
+     "w": 1080,
+     "h": 1920,
+     "fps": 30,
+     "audio": true,
+     "dupOf": "E:\\AI Faceless Video Automation\\fs-v1\\fs_v2.mp4"
+    }
+   ],
+   "latest": "Top_5_Fastest_Checkmates_Ever_Played.mp4",
+   "finalSize": 61593283,
+   "notesOpen": 0,
+   "notesTotal": 0,
+   "versions": 0,
+   "counts": {
+    "files": 1
+   },
+   "updated": 1796174342829.3076
   },
   {
    "id": "7527f07309ea",
@@ -350,7 +1024,7 @@
     "w": null,
     "h": null
    },
-   "status": "review",
+   "status": "done",
    "statusAuto": true,
    "meta": {},
    "sizes": {
@@ -495,7 +1169,7 @@
     "w": 1920,
     "h": 1080
    },
-   "status": "review",
+   "status": "done",
    "statusAuto": true,
    "meta": {},
    "sizes": {
